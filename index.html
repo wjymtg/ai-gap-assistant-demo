@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 缺口挖掘助手</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-banner">静态演示版：展示 14 篇文献的预生成分析结果（证据 / 缺口 / 选题 / 原文高亮）；上传、解析与 OCR、真实分析、编辑与删除不可用。完整版在本机运行。页图仅用于学术演示，版权归原作者。</div>
+
+<!-- 顶栏 -->
+<div class="topbar">
+  <div class="brand">AI 缺口挖掘助手</div>
+  <button class="btn hidden" id="btnTestset">导入测试集</button>
+  <button class="btn" id="btnUpload">上传 PDF</button>
+  <input type="file" id="fileInput" accept="application/pdf,.pdf" multiple class="hidden">
+  <div class="spacer"></div>
+  <div id="taskPill" class="task-pill hidden"><span class="pill-dot"></span><b id="pillText">准备中</b></div>
+  <button class="btn primary" id="btnAnalyzeSelected">分析所选</button>
+  <button class="btn" id="btnAnalyzeAll">一键全量分析</button>
+</div>
+
+<!-- 三栏 -->
+<div class="layout">
+  <!-- 左栏 -->
+  <div class="col left">
+    <div class="pane-head"><h2>文献</h2><span class="count" id="paperCount">0 篇</span></div>
+    <div class="filters">
+      <select id="fTopic"><option value="">全部主题</option></select>
+      <select id="fYear"><option value="">全部年份</option></select>
+      <select id="fLang"><option value="">全部语言</option><option value="zh">中文</option><option value="en">英文</option></select>
+      <input id="fText" placeholder="按文件名/标题搜索">
+    </div>
+    <div class="sel-actions">
+      <button class="btn sm" id="btnSelectAllVisible">全选当前</button>
+      <button class="btn sm" id="btnClearSel">取消勾选</button>
+      <button class="btn sm" id="btnSelAnalyzed">选中已解析</button>
+    </div>
+    <div class="list" id="paperList"></div>
+  </div>
+
+  <!-- 中栏 -->
+  <div class="col center">
+    <div class="center-head">
+      <div class="tabs">
+        <button class="tab on" data-view="evidence">证据<span class="n" id="tabN1">0</span></button>
+        <button class="tab" data-view="gap">缺口<span class="n" id="tabN2">0</span></button>
+        <button class="tab" data-view="idea">选题<span class="n" id="tabN3">0</span></button>
+      </div>
+      <input class="search" id="searchBox" placeholder="按关键词 / 主题 / 文献名过滤">
+      <button class="btn sm hidden" id="btnRefToggle">查看参考缺口</button>
+      <button class="btn sm hidden" id="btnRefBack">返回正式缺口</button>
+      <div class="spacer"></div>
+      <button class="btn sm" id="btnRefresh">刷新结果</button>
+    </div>
+    <div class="guide-bar" id="guideBar">
+      <span><b>三步上手：</b>第一步：在左侧勾选文献 → 第二步：点顶部「分析所选」→ 第三步：在证据 / 缺口 / 选题中查看结果，并可点回原文。</span>
+      <div class="spacer"></div>
+      <button class="btn sm" id="guideClose">知道了</button>
+    </div>
+    <div class="term-bar" title="四个术语一句话解释">
+      术语：
+      <span class="term" data-tip="原文中能直接核对的一句话；带文献、页码、维度与引句，可点回原文。"><b>证据</b></span>
+      <span class="term" data-tip="现有研究没回答的问题、结论相互冲突之处，或结论成立条件尚未被检验的地方；分「未覆盖 / 结论冲突 / 边界未验证」三类。"><b>缺口</b></span>
+      <span class="term" data-tip="结论在什么条件、样本或数据层级下才成立；边界未验证意味着换个样本或情境可能失效，是值得研究的地方。"><b>边界条件</b></span>
+      <span class="term" data-tip="本文归纳缺口的口径：只找「可以做成研究选题」的缺口，每条缺口都配证据链，而不是泛泛的不足。"><b>研究机会型</b></span>
+    </div>
+    <div class="body" id="mainBody"></div>
+  </div>
+
+  <!-- 右栏 -->
+  <div class="col right"><div class="drawer" id="drawer">
+    <div class="empty">
+      点击左侧或中间的任一结果，这里会显示完整内容与原文引句。<br>
+      再点「查看原文页」即可跳转到原文并高亮。
+    </div>
+  </div></div>
+</div>
+
+<div class="foot-note">说明：分析时文献片段会发送至 SiliconFlow 云端模型（<span id="footModel">deepseek-ai/DeepSeek-V4.1-Flash</span>）进行主题、摘要、证据、缺口与选题归纳；本地解析、OCR、索引与结果均保存在本机，密钥仅由本机服务端读取。</div>
+
+<div class="toast" id="toast"></div>
+
+<!-- 模态：上传 -->
+<div class="modal hidden" id="mUpload">
+  <div class="modal-box">
+    <div class="mh">上传 PDF</div>
+    <div class="mb">
+      <div class="drop" id="dropZone">把 PDF 拖到这里，或 <button class="linkish" id="browseBtn">选择文件</button>
+        <div style="margin-top:8px;font-size:12px">支持多选与分批；单个 ≤100 MB、≤300 页；重复文件会提示「已存在」。</div>
+        <div style="margin-top:6px;font-size:12px">加入清单后<strong>即登记文件</strong>；解析正文在点「分析所选」时进行，扫描件会自动 OCR。</div>
+      </div>
+      <div id="uploadList"></div>
+      <div class="upload-note">分析时文献片段会发送至 SiliconFlow 云端（模型 deepseek-ai/DeepSeek-V4.1-Flash）。</div>
+    </div>
+    <div class="mf"><button class="btn" id="upCancel">关闭</button><button class="btn primary" id="upConfirm">上传并加入清单</button></div>
+  </div>
+</div>
+
+<!-- 模态：确认 -->
+<div class="modal hidden" id="mConfirm">
+  <div class="modal-box">
+    <div class="mh" id="cfTitle">确认</div>
+    <div class="mb" id="cfBody"></div>
+    <div class="mf"><button class="btn" id="cfNo">取消</button><button class="btn primary" id="cfYes">确定</button></div>
+  </div>
+</div>
+
+<!-- 原文阅读器 -->
+<div class="reader hidden" id="reader">
+  <div class="reader-box">
+    <div class="reader-head">
+      <span class="t" id="rdTitle"></span>
+      <div class="spacer"></div>
+      <span class="src" id="rdSrc"></span>
+      <button class="btn sm" id="rdClose">关闭</button>
+    </div>
+    <div class="reader-meta" id="rdMeta"></div>
+    <div class="reader-body" id="rdBody"></div>
+    <div class="reader-foot" id="rdFoot"></div>
+  </div>
+</div>
+
+<script src="demo_api.js"></script><script src="demo.js"></script>
+</body>
+</html>
