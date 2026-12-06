@@ -28,7 +28,7 @@
 要求：macOS/Linux，Python 3.11–3.13；首次安装依赖需联网（PyPI）。
 
 ```bash
-cd 06-MVP
+cd source
 ./scripts/setup.sh          # 建 .venv 并安装 requirements.txt
 ```
 
