@@ -216,6 +216,7 @@ mark{background:var(--accent-soft);color:inherit;padding:0 1px;border-radius:3px
 .panel h2{font-size:13.5px;margin:0;font-weight:650}
 .paper-list{flex:1;overflow:auto;padding:8px 10px}
 .hlbox.hot{background:rgba(47,111,237,.34);border-color:rgba(47,111,237,1)}
+.hlbox.cur{background:rgba(47,111,237,.55);border:2px solid rgba(47,111,237,1);z-index:3}
 .task-pill.failed{border-color:#e6b6b1;color:var(--conflict);background:var(--conflict-soft)}
 .src.warn{color:var(--warn)}
 .banner-warn{white-space:pre-wrap}

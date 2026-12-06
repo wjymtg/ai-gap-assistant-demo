@@ -89,7 +89,15 @@
       headers["anthropic-version"] = "2023-06-01";
       body = { model: cfg.model, max_tokens: maxTokens, temperature, system, messages: [{ role: "user", content: user }] };
     }
-    const res = await fetch(url, { method: "POST", headers, body: JSON.stringify(body) });
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 150000);
+    let res;
+    try {
+      res = await fetch(url, { method: "POST", headers, body: JSON.stringify(body), signal: ctrl.signal });
+    } catch (e) {
+      if (e && e.name === "AbortError") throw new Error("模型调用超时（150s）");
+      throw new Error("模型请求失败：" + (e.message || e));
+    } finally { clearTimeout(timer); }
     let data = null;
     try { data = await res.json(); } catch (e) { data = null; }
     if (!res.ok) {
@@ -104,6 +112,10 @@
       text = (data?.content || []).filter((x) => x?.type === "text").map((x) => x.text || "").join("");
     }
     return { text, raw: data };
+  }
+
+  function isFatalLLM(e) {
+    return /密钥|权限|余额|HTTP 40[13]|auth/i.test(String((e && e.message) || e));
   }
 
   async function llmJson(opts) {
@@ -161,8 +173,9 @@
       const items = [];
       for (const it of tc.items || []) {
         const s = String(it.str || "");
-        if (!s.trim()) continue;
-        if (text && !/\s$/.test(text) && !/^\s/.test(s)) text += " ";
+        if (!s.trim()) { if (it.hasEOL) text += "\n"; continue; }
+        // 中文逐字 item 之间不能补空格；仅在西文单词之间补
+        if (text && !/\s$/.test(text) && /[A-Za-z0-9]$/.test(text) && /^[A-Za-z0-9]/.test(s)) text += " ";
         const start = text.length;
         text += s;
         const tr = it.transform || [1, 0, 0, 1, 0, 0];
@@ -172,6 +185,7 @@
           rect: [x / viewport.width, (viewport.height - y - h) / viewport.height,
                  (x + w) / viewport.width, (viewport.height - y) / viewport.height],
         });
+        if (it.hasEOL) text += "\n";
       }
       pages.push({ page_no: n, text, w: viewport.width, h: viewport.height, text_source: "text", items });
       if (n % 10 === 0) await new Promise((r) => setTimeout(r, 0));
@@ -237,7 +251,7 @@
       "1) quote 必须是原文中连续的一段文字（25–300 字），不得改写、不得用省略号；\n" +
       "2) page_no 是引句起始的 PDF 物理页码，必须在本次页码内；\n" +
       "3) 只抽取有明确原文依据的条目；没有依据的维度不要输出；\n" +
-      "4) 本版本只支持文字层 PDF，引句必须从同一页原文逐字复制。\n\n" +
+      "4) 本版本只支持文字层 PDF：引句必须从同一页原文逐字复制，不得跨页拼接。\n\n" +
       `原文：\n${chunkText}\n\n` +
       '只输出 JSON：{"evidence":[{"dim":"核心结论","page_no":12,"quote":"原文连续片段"}]}';
     return { system, user };
@@ -276,12 +290,12 @@
       "- uncovered（未覆盖）：现有研究没有回答的问题；\n- conflict（结论冲突）：不同文献对同一问题结论相反；\n- boundary（边界未验证）：结论成立的条件/样本/数据层级未检验。\n\n" +
       "硬性要求：\n1) 输出 6–12 条缺口；每条 evidence_ids 至少 2 条，且至少来自不同文献或不同页码；\n" +
       "2) evidence_ids 只能使用清单中的 id，不得编造；\n3) topic 不超过 30 字；statement 必须能由所列证据推出；\n" +
-      "4) 若不同文献对同一问题给出方向相反的结论，必须产出至少 1 条 conflict，并填写 conflict={claim_a,claim_b,evidence_a,evidence_b,dimension,same_paper}；\n" +
+      "4) 若不同文献对同一问题给出方向相反的结论（例如机器人应用对工资/就业的影响），必须产出至少 1 条 conflict，并填写 conflict={claim_a,claim_b,evidence_a,evidence_b,dimension,same_paper}；\n" +
       "5) 证据不足 2 条的候选缺口可放入 candidates（只给 1 个 evidence_id 与理由），不计正式缺口；\n" +
-      "6) 陈述里的关键判断必须在所列证据引句中有直接文字依据，不得外推；\n" +
-      "7) conflict 类缺口只列冲突双方证据。\n\n" +
+      "6) 陈述里的关键判断（如「正效应」「非制造业」「不同制度环境」）必须在所列证据引句中有直接文字依据，证据只能推出「样本期限制」时，陈述不得外推为「制度环境是否成立」；\n" +
+      "7) conflict 类缺口只列冲突双方证据（evidence_a / evidence_b），不得把与冲突无关的证据塞入。\n\n" +
       `逐篇摘要：\n${summaries.join("\n")}\n\n证据清单：\n${lines.join("\n")}\n\n` +
-      '只输出 JSON：{"gaps":[{"topic":"...","gtype":"uncovered","statement":"...","evidence_ids":[1,2],"conflict":null}],"candidates":[]}';
+      '只输出 JSON：{"gaps":[{"topic":"...","gtype":"uncovered","statement":"...","evidence_ids":[1,2],"conflict":null}],"candidates":[{"topic":"...","statement":"...","evidence_ids":[3],"reason":"..."}]}';
     return { system, user };
   }
 
@@ -297,8 +311,14 @@
     }
     const system = "你是研究结论冲突检测器。只依据证据清单判断，不得编造证据 id。只输出合法 JSON。";
     const user =
-      "请找出不同文献对**同一结果变量**给出**方向相反**结论的对子。重点检查工资/收入、就业数量、就业结构、技能溢价、收入差距。\n" +
-      "规则：必须是不同文献、同一国家或相近技术冲击、对同一结果变量方向相反；因样本/时期/制度不同造成的差异属于边界条件，不算冲突；不确定不输出。\n\n" +
+      "请找出不同文献对**同一结果变量**给出**方向相反**结论的对子。重点检查：\n" +
+      "- 工资 / 收入（提高 vs 降低）；就业数量（增加 vs 减少）；就业结构（升级 vs 极化）；\n" +
+      "- 技能溢价（扩大 vs 缩小）；收入差距（扩大 vs 缩小）。\n\n" +
+      "判定规则：\n" +
+      "1) 必须是不同文献、同一国家或相近技术冲击、对同一结果变量方向相反；\n" +
+      "2) 因样本行业/时期/制度不同造成的差异属于「边界条件」，不算冲突，不要输出；\n" +
+      "3) 不确定或只有单向证据时不输出；宁缺勿滥；\n" +
+      "4) claim_a/claim_b 各用一句话概括该文献的方向性结论。\n\n" +
       `证据清单：\n${lines.join("\n")}\n\n` +
       '只输出 JSON：{"conflicts":[{"topic":"不超过30字","statement":"冲突说明","dimension":"工资效应","claim_a":"...","claim_b":"...","evidence_a":1,"evidence_b":2}]}';
     return { system, user };
@@ -330,6 +350,16 @@
       this.state = (await loadState()) || {
         nextId: 1, papers: [], pages: [], evidence: [], gaps: [], ideas: [], tasks: [], currentTask: null,
       };
+      // 页面刷新/关闭后，原 running 任务不可能继续：标记 interrupted 可重试（DoD-9）
+      if (this.state.currentTask) {
+        const t = this.state.tasks.find((x) => x.id === this.state.currentTask);
+        if (t && (t.state === "running" || t.state === "queued")) {
+          t.state = "interrupted"; t.error_code = "interrupted";
+          t.note = "页面刷新/关闭导致任务中断，可重新点「分析所选」重试";
+          t.updated_at = now(); this.state.currentTask = null;
+          await this.persist();
+        }
+      }
       this.config = loadConfig();
     },
     async persist() { await saveState(this.state); },
@@ -341,6 +371,7 @@
       const results = [];
       for (const f of files) {
         if (!/\.pdf$/i.test(f.name)) { results.push({ status: "error", filename: f.name, message_zh: "不是 PDF" }); continue; }
+        if (f.size > 100 * 1024 * 1024) { results.push({ status: "error", filename: f.name, message_zh: "文件超过 100 MB（over_limit）" }); continue; }
         const dup = this.state.papers.find((p) => p.filename === f.name && p.file_size === f.size);
         if (dup) { results.push({ status: "duplicate", filename: f.name, message_zh: "已存在" }); continue; }
         const id = this.nextId();
@@ -386,6 +417,8 @@
       }
       const papers = this.state.papers.filter((p) => paperIds.includes(p.id));
       if (!papers.length) throw new Error("没有可分析的文献");
+      const noFile = papers.find((p) => !p.file);
+      if (noFile && !papers.every((p) => !p.file)) throw new Error(`「${noFile.title}」需重新上传后再分析`);
       const id = this.nextId();
       const task = { id, state: "queued", stage: "parse", total: papers.length, done: 0, percent: 0,
         paper_ids: paperIds, token_used: 0, created_at: now(), updated_at: now(), warnings: [] };
@@ -410,9 +443,11 @@
           if (task.cancel_requested) return;
           task.current_paper = { id: p.id, title: p.title };
           try {
-            const { pages } = await parsePdf(p.file);
-            this.state.pages = this.state.pages.filter((x) => x.paper_id !== p.id);
+            if (!p.file) throw new Error("浏览器未保存该 PDF 文件（刷新后需重新上传）");
+            const { pages, numPages } = await parsePdf(p.file);
+            if (numPages > 300) throw Object.assign(new Error("超过 300 页（over_limit）"), { code: "over_limit" });
             const totalChars = pages.reduce((n, x) => n + (x.text || "").length, 0);
+            this.state.pages = this.state.pages.filter((x) => x.paper_id !== p.id);
             if (totalChars < 50) {
               p.parse_status = "failed"; p.failures = [{ failure_code: "ocr_unsupported", message_zh: "本版本不支持扫描件 OCR：该 PDF 没有可提取的文字层" }];
             } else {
@@ -420,42 +455,57 @@
               p.parse_status = "parsed"; p.failures = [];
               this.state.pages.push(...pages.map((x) => ({ ...x, paper_id: p.id, id: this.nextId() })));
             }
-          } catch (e) { p.parse_status = "failed"; p.failures = [{ failure_code: "invalid_file", message_zh: e.message }]; }
+          } catch (e) {
+            const code = e?.code === "over_limit" ? "over_limit"
+              : e?.name === "PasswordException" ? "encrypted" : "invalid_file";
+            p.parse_status = "failed";
+            p.failures = [{ failure_code: code, message_zh: code === "encrypted" ? "PDF 已加密，需解密后重传" : e.message }];
+          }
           task.done = i + 1; task.updated_at = now(); await this.persist();
         }
         const okPapers = papers.filter((p) => p.parse_status === "parsed");
-        if (!okPapers.length) throw new Error("没有可分析的文字层 PDF（扫描件不支持 OCR）");
+        if (!okPapers.length) {
+          const codes = [...new Set(papers.flatMap((p) => (p.failures || []).map((f) => f.failure_code)))];
+          throw Object.assign(new Error(codes.includes("ocr_unsupported")
+            ? "没有可分析的文字层 PDF（扫描件不支持 OCR）"
+            : "所选文献全部解析失败：见左侧各文献的失败原因"), { code: codes.join(",") || "invalid_file" });
+        }
 
         // 主题 + 摘要
         await setStage("topic");
         for (let i = 0; i < okPapers.length; i++) {
+          if (task.cancel_requested) return;
           const p = okPapers[i]; task.current_paper = { id: p.id, title: p.title };
           const text = this.paperText(p.id, 8000);
           try {
             const obj = await llmJson({ ...topicPrompt(p.title, text), maxTokens: 400 });
             p.topics = (Array.isArray(obj.topics) ? obj.topics : []).map((x) => String(x).slice(0, 30)).filter(Boolean).slice(0, 3);
-          } catch (e) { p.topics = []; task.warnings.push(`主题失败：${p.title}（${e.message}）`); }
+          } catch (e) { if (isFatalLLM(e)) throw e; p.topics = []; task.warnings.push(`主题失败：${p.title}（${e.message}）`); }
           task.done = i + 1; await this.persist();
         }
         await setStage("summary");
         for (let i = 0; i < okPapers.length; i++) {
+          if (task.cancel_requested) return;
           const p = okPapers[i]; task.current_paper = { id: p.id, title: p.title };
           try {
             const obj = await llmJson({ ...summaryPrompt(p.title, this.paperText(p.id, 12000)), maxTokens: 1600 });
             p.summary = obj;
-          } catch (e) { p.summary = null; task.warnings.push(`摘要失败：${p.title}（${e.message}）`); }
+          } catch (e) { if (isFatalLLM(e)) throw e; p.summary = null; task.warnings.push(`摘要失败：${p.title}（${e.message}）`); }
           task.done = i + 1; await this.persist();
         }
 
         // 证据
         await setStage("evidence");
         for (let i = 0; i < okPapers.length; i++) {
+          if (task.cancel_requested) return;
           const p = okPapers[i]; task.current_paper = { id: p.id, title: p.title };
           await this.evidenceFor(p, task);
+          if (task.cancel_requested) return;
           task.done = i + 1; await this.persist();
         }
 
         // 缺口
+        if (task.cancel_requested) return;
         await setStage("gap");
         const evs = this.state.evidence;
         if (evs.length >= 4 && new Set(evs.map((e) => e.paper_id)).size >= 2) {
@@ -463,15 +513,19 @@
         } else task.warnings.push("缺口：证据不足（<4 条或 <2 篇），未归纳");
 
         // 选题
+        if (task.cancel_requested) return;
         await setStage("idea");
         await this.buildIdeas(task);
+        if (task.cancel_requested) return;
 
         task.state = "completed"; task.stage = "idea"; task.percent = 100; task.done = papers.length;
         task.current_paper = null; task.updated_at = now();
         this.state.currentTask = null;
         await this.persist();
       } catch (e) {
-        task.state = "failed"; task.error_code = "internal_error"; task.note = e.message; task.updated_at = now();
+        task.state = "failed";
+        task.error_code = /密钥|权限|余额|HTTP 40[13]|auth/i.test(String(e.message || e)) ? "auth_error" : (e && e.code) || "internal_error";
+        task.note = e.message; task.updated_at = now();
         this.state.currentTask = null; await this.persist();
       }
     },
@@ -490,6 +544,7 @@
     async evidenceFor(p, task) {
       const pages = this.state.pages.filter((x) => x.paper_id === p.id).sort((a, b) => a.page_no - b.page_no);
       const chunkSize = 8, overlap = 1;
+      const prev = this.state.evidence.filter((e) => e.paper_id === p.id);
       this.state.evidence = this.state.evidence.filter((e) => e.paper_id !== p.id);
       for (let i = 0; i < pages.length; i += chunkSize - overlap) {
         if (task.cancel_requested) return;
@@ -499,9 +554,10 @@
         const pageNos = chunk.map((pg) => pg.page_no).join("、");
         let obj;
         try { obj = await llmJson({ ...promptsFor(p.title, text, pageNos), maxTokens: 2400 }); }
-        catch (e) { task.warnings.push(`证据失败：${p.title} 第${pageNos}页（${e.message}）`); break; }
+        catch (e) { if (isFatalLLM(e)) throw e; task.warnings.push(`证据失败：${p.title} 第${pageNos}页（${e.message}）`); break; }
         const items = Array.isArray(obj.evidence) ? obj.evidence : [];
         for (const raw of items) {
+          if (task.cancel_requested) break;
           const it = validateEvidence(raw);
           if (!it) continue;
           const pg = chunk.find((x) => x.page_no === it.page_no);
@@ -519,6 +575,11 @@
         if (i + chunkSize >= pages.length) break;
       }
       p.evidence_count = this.state.evidence.filter((e) => e.paper_id === p.id).length;
+      if (task.cancel_requested) {
+        // 取消：恢复该篇原有证据，丢弃半完成的本次结果
+        this.state.evidence = this.state.evidence.filter((e) => e.paper_id !== p.id).concat(prev);
+        p.evidence_count = prev.length;
+      }
     },
 
     async buildGaps(papers, evs, task) {
@@ -530,7 +591,7 @@
       });
       let obj;
       try { obj = await llmJson({ ...gapPrompt(summaryLines, evs), maxTokens: 2400 }); }
-      catch (e) { task.warnings.push(`缺口失败：${e.message}`); return; }
+      catch (e) { if (isFatalLLM(e)) throw e; task.warnings.push(`缺口失败：${e.message}`); return; }
       let raws = Array.isArray(obj.gaps) ? obj.gaps.slice() : [];
       const cp = conflictPrompt(evs);
       if (cp) {
@@ -541,7 +602,7 @@
             raws.push({ topic: String(c.topic || "").slice(0, 30), gtype: "conflict", statement: c.statement,
               evidence_ids: [a, b], conflict: { claim_a: c.claim_a, claim_b: c.claim_b, evidence_a: a, evidence_b: b, dimension: c.dimension, same_paper: false } });
           }
-        } catch (e) { task.warnings.push(`冲突专检失败：${e.message}`); }
+        } catch (e) { if (isFatalLLM(e)) throw e; task.warnings.push(`冲突专检失败：${e.message}`); }
       }
       const byId = new Map(evs.map((e) => [e.id, e]));
       const prepared = [];
@@ -587,28 +648,37 @@
       const gaps = this.state.gaps;
       this.state.ideas = [];
       if (!gaps.length) return;
-      const evsByGap = new Map(gaps.map((g) => [g.id, g.evidence || []]));
-      try {
-        const obj = await llmJson({ ...ideaPrompt(gaps, evsByGap), maxTokens: 2400 });
-        for (const raw of (obj.ideas || [])) {
-          const gid = Number(raw.gap_id);
-          const g = gaps.find((x) => x.id === gid);
-          if (!g) continue;
-          const idea = validateIdea(raw);
-          if (!idea) continue;
-          const allowed = new Set((g.evidence || []).map((e) => e.id));
-          let ids = idea.evidence_ids.filter((i) => allowed.has(i));
-          if (!ids.length) ids = [g.primary_evidence_id];
-          const id = this.nextId();
-          const evs = ids.map((i) => (g.evidence || []).find((e) => e.id === i)).filter(Boolean);
-          this.state.ideas.push({
-            id, ...idea, gap_id: gid, evidence_ids: ids, status: "active", gap_active: true, gap_topic: g.topic,
-            evidence: evs,
-          });
+      // 逐缺口生成选题：单次大调用易超时且一处失败会丢掉全部选题
+      for (const g of gaps) {
+        if (task.cancel_requested) return;
+        const evsByGap = new Map([[g.id, g.evidence || []]]);
+        let obj;
+        try { obj = await llmJson({ ...ideaPrompt([g], evsByGap), maxTokens: 1200 }); }
+        catch (e) {
+          if (isFatalLLM(e)) throw e;
+          task.warnings.push(`选题失败：${g.topic}（${e.message}）`);
+          continue;
         }
-      } catch (e) { task.warnings.push(`选题失败：${e.message}`); }
+        const ideas = (obj.ideas || []).filter((x) => Number(x.gap_id) === g.id);
+        const raw = ideas[0] || (obj.ideas || [])[0];
+        if (!raw) { task.warnings.push(`选题失败：${g.topic}（模型未返回该缺口）`); continue; }
+        const idea = validateIdea(raw);
+        if (!idea) { task.warnings.push(`选题失败：${g.topic}（字段不全）`); continue; }
+        const allowed = new Set((g.evidence || []).map((e) => e.id));
+        let ids = idea.evidence_ids.filter((i) => allowed.has(i));
+        if (!ids.length) ids = [g.primary_evidence_id];
+        const id = this.nextId();
+        const evs = ids.map((i) => (g.evidence || []).find((e) => e.id === i)).filter(Boolean);
+        this.state.ideas.push({
+          id, ...idea, gap_id: g.id, evidence_ids: ids, status: "active", gap_active: true, gap_topic: g.topic,
+          evidence: evs,
+        });
+        await this.persist();
+      }
     },
   };
 
   window.BYOK_ENGINE = Engine;
+  Engine.highlightRects = highlightRects;
+  Engine.findExactSpan = findExactSpan;
 })();

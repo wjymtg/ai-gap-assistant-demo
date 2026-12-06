@@ -110,13 +110,13 @@ function renderEvidence(body) {
       <div class="txt"><div class="row"><span class="dim">${esc(e.dim)}</span></div>
       <div class="quote">${esc(e.quote)}</div>
       <div><span class="src">${esc(e.paper_title)} · 第 ${e.page_no} 页</span></div></div>
-      <button class="btn sm" data-src="${e.paper_id}:${e.page_no}">查看原文</button></div>`).join("");
+      <button class="btn sm" data-src="${e.paper_id}:${e.page_no}" data-ev="${e.id}">查看原文</button></div>`).join("");
   $$(".ev-row .txt", body).forEach((el) => el.onclick = () => openEvidence(+el.parentNode.dataset.ev));
-  $$("[data-src]", body).forEach((b) => b.onclick = (ev) => { ev.stopPropagation(); const [p, g] = b.dataset.src.split(":").map(Number); openReader(p, g); });
+  $$("[data-src]", body).forEach((b) => b.onclick = (ev) => { ev.stopPropagation(); const [p, g] = b.dataset.src.split(":").map(Number); readFrom({ kind: "evidence", id: +b.dataset.ev })(p, g); });
 }
 function openEvidence(id) {
   const e = S.evidence.find((x) => x.id === id); if (!e) return;
-  S.current = { kind: "evidence", id };
+  S.current = { kind: "evidence", id, evKey: e.paper_id + ":" + e.page_no };
   $("#drawer").innerHTML = `<h3>证据详情</h3><div class="quote">${esc(e.quote)}</div>
     <dl class="kv"><dt>维度</dt><dd>${esc(e.dim)}</dd><dt>文献</dt><dd>${esc(e.paper_title)}</dd><dt>位置</dt><dd>第 ${e.page_no} 页</dd><dt>校验</dt><dd>原文精确匹配</dd></dl>
     <div class="row"><button class="btn sm primary" data-read="${e.paper_id}:${e.page_no}">查看原文页并高亮</button></div>`;
@@ -166,6 +166,7 @@ function openIdea(id) {
 
 /* ---------------- 原文阅读器 ---------------- */
 function wireRead(root) { $$("[data-read]", root).forEach((b) => b.onclick = () => { const [p, g] = b.dataset.read.split(":").map(Number); openReader(p, g); }); }
+function readFrom(focus) { return (paperId, pageNo) => { S.current = focus; focus.evKey = paperId + ":" + pageNo; openReader(paperId, pageNo); }; }
 let pdfDocCache = new Map();
 async function getPdfDoc(paperId) {
   if (pdfDocCache.has(paperId)) return pdfDocCache.get(paperId);
@@ -193,12 +194,12 @@ async function openReader(paperId, pageNo) {
     wrap.appendChild(canvas);
     const rec = E.state.pages.find((x) => x.paper_id === paperId && x.page_no === pageNo);
     let rects = [];
-    let hlIds = new Set(S.current && S.current.kind === "evidence" ? [S.current.id] : []);
+    let hlIds = new Set(S.current && S.current.kind === "evidence" && S.current.evKey === paperId + ":" + pageNo ? [S.current.id] : []);
     if (S.current && S.current.kind === "gap") { const g = S.gaps.find((x) => x.id === S.current.id); hlIds = new Set((g?.evidence || []).filter((e) => e.page_no === pageNo).map((e) => e.id)); }
     if (S.current && S.current.kind === "idea") { const i = S.ideas.find((x) => x.id === S.current.id); hlIds = new Set((i?.evidence || []).filter((e) => e.page_no === pageNo).map((e) => e.id)); }
     const pageEvs = E.state.evidence.filter((e) => e.paper_id === paperId && e.page_no === pageNo);
     for (const e of pageEvs) {
-      const h = highlightRects(rec, e.quote);
+      const h = E.highlightRects(rec, e.quote);
       for (const r of h.rects) rects.push({ r, hot: hlIds.has(e.id) });
       if (!h.rects.length && e.char_start >= 0) {
         const items = (rec.items || []).filter((it) => Math.min(e.char_end, it.end) > Math.max(e.char_start, it.start));
@@ -207,7 +208,7 @@ async function openReader(paperId, pageNo) {
     }
     for (const { r, hot } of rects) {
       const d = document.createElement("div");
-      d.className = "hlbox" + (hot ? " hot" : "");
+      d.className = "hlbox" + (hot ? " hot cur" : "");
       d.style.left = (r[0] * 100).toFixed(3) + "%"; d.style.top = (r[1] * 100).toFixed(3) + "%";
       d.style.width = ((r[2] - r[0]) * 100).toFixed(3) + "%"; d.style.height = ((r[3] - r[1]) * 100).toFixed(3) + "%";
       wrap.appendChild(d);
@@ -229,7 +230,7 @@ function renderTask() {
   if (!t) { pill.classList.add("hidden"); return; }
   pill.classList.remove("hidden");
   const stageCn = { parse: "解析", topic: "主题", summary: "逐篇摘要", evidence: "证据", gap: "缺口", idea: "选题", queued: "排队" }[t.stage] || t.stage;
-  $("#pillText").textContent = t.state === "running" || t.state === "queued" ? `分析中 · ${stageCn} · ${t.done}/${t.total}` : `${({ completed: "已完成", failed: "失败", cancelled: "已取消" })[t.state] || t.state}`;
+  $("#pillText").textContent = t.state === "running" || t.state === "queued" ? `分析中 · ${stageCn} · ${t.done}/${t.total}` : `${({ completed: "已完成", failed: "失败", cancelled: "已取消", interrupted: "已中断 · 可重试" })[t.state] || t.state}`;
   pill.classList.toggle("failed", t.state === "failed");
   $("#btnCancel").classList.toggle("hidden", !(t.state === "running" || t.state === "queued"));
   const wp = $("#warnings");
@@ -237,6 +238,7 @@ function renderTask() {
   wp.classList.toggle("hidden", !ws.length);
   wp.innerHTML = ws.length ? `<b>警告 ${ws.length} 条：</b>` + ws.slice(-5).map((w) => `<div>⚠ ${esc(w)}</div>`).join("") : "";
   if (t.state === "failed") { wp.classList.remove("hidden"); wp.innerHTML += `<div class="errline">✕ ${esc(t.note || "任务失败")}</div>`; }
+  if (t.state === "interrupted") { wp.classList.remove("hidden"); wp.innerHTML += `<div class="errline">✕ ${esc(t.note || "任务已中断，可重新分析")}</div>`; }
 }
 function pollTask() {
   clearInterval(S.timer);
