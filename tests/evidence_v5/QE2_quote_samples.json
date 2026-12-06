@@ -1,0 +1,1262 @@
+{
+ "text": {
+  "pos": [
+   {
+    "variant": "true_quote",
+    "paper_id": 64,
+    "page_no": 7,
+    "quote": "据库和IFR工业机器人数据库数据等计算得到。(三)模型设定1.基准回归模型为刻画人工智能发展影响制造业劳动力就业的非线性",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 7,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 61,
+    "page_no": 7,
+    "quote": "设将导致制造业就业份额相对提高，进而引发劳动力向制造业再配置。①增加这一假设是为了获得显式解。为了增强结论的可信度，本文",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 7,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 60,
+    "page_no": 14,
+    "quote": "用熵值法对企业智能化转型的多维子指标重新赋权，构建替代性的综合指标，以缓解投影寻踪模型在权重识别过程中的方法依赖性。回归",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 14,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 59,
+    "page_no": 8,
+    "quote": "人工智能。由于1-ϕ()iγk()iηd[]么必存在唯一的任务I͂d∈[N-1，N，使得在这个任务上两种",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 8,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 66,
+    "page_no": 9,
+    "quote": "整企业员工结构实现更高水平的人机适配，提高企业整体效率，而不仅仅是单个员工的表现。此外，本文还进行",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 9,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 60,
+    "page_no": 13,
+    "quote": "hock直接效应调节效应直接效应调节效应变量（1）（2）（3）（4）（5）（6）0.0165***0.0429***0.",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 13,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 68,
+    "page_no": 8,
+    "quote": "7.04%13760950.58%复杂问题解决技能14813.11%1376091.26%资源管理技能148119.72",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 8,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 67,
+    "page_no": 14,
+    "quote": "国工业机器人应用数据构造区域工业机器人渗透度进行回归可能面临潜在的内生性问题。一方面，国内",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 14,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 59,
+    "page_no": 30,
+    "quote": "）（0.007）企业固定效应控制控制控制控制控制季度固定效应控制控制控制控制控制45054787471032935072",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 30,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 67,
+    "page_no": 17,
+    "quote": "渗透度这一变量的情况下，仅采用2013年数据对基准模型进行回归，发现核心解释变量区域工业机器人渗透度的系数也不显著。这说",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 17,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 67,
+    "page_no": 16,
+    "quote": "业中的生产、运输、建筑及有关人员的工资性收入有显著负面影响，这种影响在本地居民和流动人口样本中都显著存在。而",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 16,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 60,
+    "page_no": 1,
+    "quote": "替代；但当技术扩展至高技能领域，泛化的学历积累难以满足精准技能适配，最终削弱高技能互补效应。本文研究揭示了在智能化转型进",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 1,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 66,
+    "page_no": 1,
+    "quote": "化的国家自动化技术已经得到广泛应用，比如经历人口结构快速变化的日本、韩国和德国，制造业每千人中工业机器人的数量都远超美国",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 1,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 65,
+    "page_no": 22,
+    "quote": "了工业机器人对中国就业市场的异质性影响。首先，本文通过经验检验发现，工业机器人通过替代效应和回补效应重塑了中国城市就业格",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 22,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 66,
+    "page_no": 30,
+    "quote": "能培训是否能让没有应用机器人的企业中的劳动力，在有机器人应用的企业中胜任相同工作岗位并且提高其工资收入呢？由于数据限制，",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 30,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 62,
+    "page_no": 16,
+    "quote": "的求职意愿和简历投递均明显低于男性；仅在人工智能暴露程度最高的职业中（位于五分位），女性从事相应职业的数量、求职意愿和简",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 16,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 70,
+    "page_no": 3,
+    "quote": "loyed.Broadlyspeaking,AIreferstothestudyanddevelopmentof“int",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 3,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 70,
+    "page_no": 12,
+    "quote": "cesofdoctorsorchallengethecurrentbusinessmodelof",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 12,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 66,
+    "page_no": 18,
+    "quote": "018年扩展到广东、湖北、四川、江苏和吉林五省。若政策补贴随时间变化，仅湖北和广东存在变动，而其他省份工具变量仍为截面数",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 18,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 67,
+    "page_no": 13,
+    "quote": "低技能职业,是为1，否则为0）的系数在全样本和分部门样本中都显著为正。对于流动人口，Exposure_CH×middle",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 13,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 70,
+    "page_no": 5,
+    "quote": "al(machines)inarangeoftasksperformedbyhumans.6A",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 5,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 60,
+    "page_no": 21,
+    "quote": "等级与薪酬待遇之间的关联，提升技能型岗位的社会认可度，弱化“学历本位”观念对教育投资的非",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 21,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 64,
+    "page_no": 12,
+    "quote": "3∗∗0.074∗∗∗0.276∗∗0.072∗∗∗2014(2.406)(2.",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 12,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 60,
+    "page_no": 12,
+    "quote": "42）（3.8656）AI×Overedu-0.3000***-1.3707***（-3.1440）（-3.4133）-",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 12,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 63,
+    "page_no": 10,
+    "quote": "0.31230.2997******0.33070.3103Edu******0.19370.1952Exp",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 10,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 59,
+    "page_no": 29,
+    "quote": "体力labor0.150***0.475***0.261***0.044-0.202",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 29,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 66,
+    "page_no": 3,
+    "quote": "，自动化技术既可能通过提高生产力带来工资增长，产生生产率效应，也可能通过替代部分劳动力降低工资，带来替代效应。自",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 3,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 61,
+    "page_no": 26,
+    "quote": "训体系，缩短生活性服务业低技能劳动力的技能重塑时长。此外，适度引导劳动力向制造业",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 26,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 65,
+    "page_no": 13,
+    "quote": "的就业份额上升，工业机器人渗透度与行业总替代性交互项系数应显著为负。①在本刊网站本文补充材料附录2中，我们也使用lnem",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 13,
+     "match": "exact",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 65,
+    "page_no": 5,
+    "quote": "022），发现工业机器人提高了本地行业的劳动力报酬。对上述4种效应综合影响的讨论，已有文献往往选取2-3",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 5,
+     "match": "exact",
+     "sim": 1.0
+    }
+   }
+  ],
+  "neg": [
+   {
+    "variant": "tamper_word",
+    "paper_id": 64,
+    "page_no": 7,
+    "quote": "量考虑到影响就业的其他相关因素,本文还选取了各地区经济发展水平(甲乙GDP对数)、产业结构水平(第三产业产值/GDP)、",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 61,
+    "page_no": 7,
+    "quote": "mls的变化率，须假设ϕL=ϕH=ϕ。该假设的经济含义为制甲乙和服务业部门的人工智能技术不存在明显的技能偏向①。对式（1",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 60,
+    "page_no": 14,
+    "quote": "信息披露三个层面，衡量企业的智能化转型程度。②采甲乙值法对企业智能化转型的多维子指标重新赋权，构建替代性的综合指标，以缓",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 59,
+    "page_no": 8,
+    "quote": "左侧，企业选择采用生成式人工智能完成任务，在I͂d右侧，企业选择采用劳甲乙完成任务。N，从而得到Wd>且Wd①上文表明c",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 66,
+    "page_no": 9,
+    "quote": "工作任务不同，从而表现出与甲乙人不同的关系。比如生产工人更偏向于简单重复性任务，更",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 60,
+    "page_no": 13,
+    "quote": "偏差。为进一步缓解内生性干扰，本文采用工具变量法与外生甲乙冲击检验，为识别智能化转型的直接效应①内生性处理结果参见《中国",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 68,
+    "page_no": 8,
+    "quote": "著降低了企业内部收入差距。列（2）、列（3）分别报告了企业AI应用水甲乙管理层与普通员工平均工资的影响。结果显示，AI分",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 67,
+    "page_no": 14,
+    "quote": "明，可以在1%显著性水平下拒绝弱工具变量的原假设，工甲乙量是有效的。IV2SLS第二阶段回归结果表明，对制造业部门劳动者",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 59,
+    "page_no": 30,
+    "quote": "此，本文检验了技术创新提升机制。甲乙0回归结果表明，生成式人工智能显著提升了企业研发强度和发明申",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 67,
+    "page_no": 17,
+    "quote": "证是否是样本损失的原因，本文在不加入区域计算机渗透度这一变量的情况下，甲乙用2013年数据对基准模型进行回归，发现核心解",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 67,
+    "page_no": 16,
+    "quote": "义。关键词机器人劳动收入工资极化户籍制度一引言技术变迁在推动人类社会进步的同时，也会对收入分配和社会平等产生重要影响，进",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 60,
+    "page_no": 1,
+    "quote": "教育体系所供给的某教育层次的劳动力，与国民经济各部门对该层次劳动力的需求之间存在的系统性缺口，从而导致劳动力市场无法充分",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 66,
+    "page_no": 1,
+    "quote": "务数据，利用LP法和OP法计算每个企业的全要素生产率，然后估计方程（16）：（16）TFPcjt=ξ0+ξfrobotc",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 65,
+    "page_no": 22,
+    "quote": "成效应的影响；低替代性职业大多是认知任务密集职业，受自动化影响的净效应为正，主要受回补效应、生产率效应及组成效应的影响。",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 66,
+    "page_no": 30,
+    "quote": "异中，1/3以上可以由人口老龄化来解释（AcemogluandRestrepo，2022a）。中国也正在经历快速的人口结",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 62,
+    "page_no": 16,
+    "quote": "存在演进以及不同劳动者会受到异质性影响这两个方面，重新考察了这一经典问题。通过比较工业机器人、计算机软件和人工智能这三种",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 70,
+    "page_no": 3,
+    "quote": "areimportantinthecontextofAI.15SeeOngandNee(2",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 70,
+    "page_no": 12,
+    "quote": "man,DavidAutor,ErikBrynjolfsson,StuFeldman,MikePiore,JimPo",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 66,
+    "page_no": 18,
+    "quote": "从微观层面研究机器人应用对劳动力工资的影响及其机制。研究发现，机器人应用能够带来5.4%的工资增长效应，从经验上验证了中",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 67,
+    "page_no": 13,
+    "quote": "在人工智能时代，健全统一的劳动力大市场、兼顾工作的安全性和灵活性，对推动高质量就业和促进共同富裕具有",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 59,
+    "page_no": 19,
+    "quote": "更丰富的上市企业数据。首先，利用Python从智联招聘、前程无忧、拉勾网工智能因其强渗透性、替代性及多要素协同性，对部门",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 62,
+    "page_no": 6,
+    "quote": "的企业中，执行非常规任务的女工占比尤其低。孙早和韩颖（2022）指出，人工智能发展在增加低技在信息处理、决策优化等认知型",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 60,
+    "page_no": 8,
+    "quote": "022年中国A股上市公司年度数据为初始研究样本，为求数据的准确性和可靠性，按照以下原则剔除异常样880.69防化器材制造",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 61,
+    "page_no": 28,
+    "quote": "进、摩擦与转型——劳动力市场微观实证与体制分析》，《经济研究》）（0.169）-0.047-0.548***常规手工任务",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 67,
+    "page_no": 12,
+    "quote": "列回归设定相同。限于篇幅，完整回归结果可到本刊网站下载相关附件，后表同。（资料来源:根据《中国统计年鉴(2012-202",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 66,
+    "page_no": 21,
+    "quote": "用｛0.013｝***｛0.172｝*2570625706观测数企业特征控制控能化转型对就业的影响并非单一线性的岗位消减",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 59,
+    "page_no": 44,
+    "quote": "ulation,andInequalityintheBritishIndustrialRevol能劳动力与制造业技能需求",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 64,
+    "page_no": 11,
+    "quote": ")(3.98)-2.5045.622∗∗∗5.734∗∗∗常数项(-1.50)(4.9《机器人的兴起如何影响中国劳动力市",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 68,
+    "page_no": 5,
+    "quote": "AI_IVjt+β2Controljt+µi+γt+εjt其中，AI_IVjt表示工具变量。ini、文心一言、*郑世林：",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 67,
+    "page_no": 18,
+    "quote": "理论分析表明，工业机器人应用直接影响制造业部门劳动者工资的一个重要机指数的大小并不能直接理解为职业被数字技术替代的可能性",
+    "absent_from_chunk": true,
+    "match": null
+   }
+  ]
+ },
+ "ocr": {
+  "pos": [
+   {
+    "variant": "true_quote",
+    "paper_id": 72,
+    "page_no": 19,
+    "quote": "my.Keywords:talentintroductionpolicies;optimallaborallo",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 19,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 72,
+    "page_no": 10,
+    "quote": "业行业人才需求来识别与制造业相关的人才引进政策。④当人才引进政策与",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 10,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 72,
+    "page_no": 11,
+    "quote": "能化发展越有利。表6异质性分析：政策强度和政策门槛(1)(2)人才政策强度LFRILFRIYTalent-0.0030-",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 11,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 72,
+    "page_no": 3,
+    "quote": "高层次人才要求的城市数量在17%以上①。在激励措施方面，各地政府采用安居落户、创新创业支持、经济补贴、绩效奖",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 3,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 72,
+    "page_no": 7,
+    "quote": "健标准误，以下各表同。122中位数最大值1.00001.00000.489715.",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 7,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 72,
+    "page_no": 15,
+    "quote": "固定效应87258725872587250.92170.90850.92190.90902.经济",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 15,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 71,
+    "page_no": 18,
+    "quote": "经济普查企业数据的实证研究［J].管理世界，2011，（4）：26",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 18,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 72,
+    "page_no": 1,
+    "quote": "技术员工，为工业机器人应用提供了人才支撑。进一步地，政策层面的异质性分析发现",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 1,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 71,
+    "page_no": 9,
+    "quote": "密切相关（武鹏，2011），即单位劳动投入在高资本密集度行业有更高的产出，高资本密集度行业也有更强的意愿向劳动者支付高额",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 9,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 72,
+    "page_no": 5,
+    "quote": "po，2022）。总体来看，工业机器人使用密度越高，对高学历高技能劳动力的需求越高（Ad",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 5,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 72,
+    "page_no": 17,
+    "quote": "问题研究[J].经济研究，2009，（2）：106-118.【5]宁光杰，",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 17,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 71,
+    "page_no": 14,
+    "quote": ".023**(0.003)(0.001)(0.028)(0.010)54",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 14,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 71,
+    "page_no": 19,
+    "quote": "trainingandothermeasuresforjobtransfe",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 19,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 72,
+    "page_no": 14,
+    "quote": "2)(-0.1010)0.0579***(2.7760)0.0803***0.0739***(",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 14,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 72,
+    "page_no": 16,
+    "quote": "密度较高以及民营企业中更强，在经济发展水平较高、政府干预较少、房价较高的城市中，政策对制",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 16,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 71,
+    "page_no": 11,
+    "quote": "收入差距与劳动力技能结构(2)(3)(4)(5)(6)GapPremiumSkilledRatioSkil",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 11,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 71,
+    "page_no": 12,
+    "quote": "装密度rob衡量的核心变量智能化水变，对技能劳动力数量的回归的显著性有所增强，但对非技能劳动力数量影响仍",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 12,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 72,
+    "page_no": 4,
+    "quote": "工业2024年第5期25%。人才净流入率的增长幅度大于人才流入率增幅，说明人才引进政策不仅带来了人才的流人，还能在一定程",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 4,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 72,
+    "page_no": 8,
+    "quote": "bor_Hiring为机器人相关员工招聘数量除以企业雇员人数。②本文采用智联招聘数据对机制检验进行补",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 8,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 71,
+    "page_no": 5,
+    "quote": "化、非认知型职业更容易被智能化技术所替代；而思维能力、社交能力较强，",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 5,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 71,
+    "page_no": 17,
+    "quote": "位创造能力，使其与中国工业行业劳动力结构的高级化趋势之间形成良性正反馈。考虑到智能化显著降低了工业行业非技",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 17,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 71,
+    "page_no": 4,
+    "quote": "将先分享数字化、智能化红利，并借由“技能组成工资”与“利润分享工资”转化为行业间实际收入差异（王",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 4,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 72,
+    "page_no": 6,
+    "quote": "e企业期末总资产的自然对数ROA企业净利润/总资产企业控制变",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 6,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 71,
+    "page_no": 13,
+    "quote": "WageGapRob0.0471\"*0.0294**(0.0071)(0.0049)SkilledRatio-0",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 13,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 72,
+    "page_no": 12,
+    "quote": "化相关政策(2)(3)(4)LFRIYLFRILFRIY-0.0036",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 12,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 71,
+    "page_no": 8,
+    "quote": "业层面较高的断程度并不一定代表更高的智能化发展水平，更不能直接证明工业智能化对垄断行业收人提升作用更加明显，因此有必要在",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 8,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 71,
+    "page_no": 10,
+    "quote": "b替换Rob。（2)其他中介变量设计。①产品创新能力NewPro。以行",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 10,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 71,
+    "page_no": 1,
+    "quote": "06）；教育部人文社会科学研究一般项目“收入不平等对中国长期经济增长影响的研究”（批准号1",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 1,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 71,
+    "page_no": 6,
+    "quote": "通过加速信息的收集与获取，以及构建智能化的生产与研发决策模式，实现了生产组织方式的创新与变",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 6,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   },
+   {
+    "variant": "true_quote",
+    "paper_id": 72,
+    "page_no": 2,
+    "quote": "高质量发展的动力。2021年12月，工业和信息化部等15部门联合发布《十四五”机器人产业",
+    "absent_from_chunk": false,
+    "match": {
+     "page_no": 2,
+     "match": "ocr_f1",
+     "sim": 1.0
+    }
+   }
+  ],
+  "neg": [
+   {
+    "variant": "tamper_word",
+    "paper_id": 72,
+    "page_no": 19,
+    "quote": "theprimaryr甲乙ource,howtoempowerth",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 72,
+    "page_no": 10,
+    "quote": "应城市固定效应年份甲乙效应602360230.77930",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 72,
+    "page_no": 11,
+    "quote": "障等措施。人才引进政甲乙槛Thr，若人才引进政策中对专业技能",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 72,
+    "page_no": 3,
+    "quote": "议等方面，研究了企业为甲乙劳动力短缺或劳动力成本上升而使用机器替代劳",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 72,
+    "page_no": 7,
+    "quote": "生成LFRI和LFR甲乙。表2全样本描述性统计变量样本量均值",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 72,
+    "page_no": 15,
+    "quote": "位数时GovInt取甲乙否则取0。由表10第（3）、（4）可知，",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 71,
+    "page_no": 18,
+    "quote": "232.[18JAc甲乙oglu,D.,andP.Restre",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 72,
+    "page_no": 1,
+    "quote": "略下，推动制造业高甲乙智能化是增强核心竞争力、实现制造业",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 71,
+    "page_no": 9,
+    "quote": "往以机器设备为载体，甲乙量提出较高要求，将更加强调在研发、生产、",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "tamper_word",
+    "paper_id": 72,
+    "page_no": 5,
+    "quote": "库获得。最后，本文甲乙类数据合并，剔除ST和\"ST公司",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 72,
+    "page_no": 17,
+    "quote": "否能够提高制造业企业的智能化水平。研究结果发现，人才引进政策的推出促使企业增加",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 71,
+    "page_no": 14,
+    "quote": "命与产业变革浪潮冲击下，工业智能化与工业制造技术不断融合，作为技术进步副产品的行业收人差距",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 71,
+    "page_no": 19,
+    "quote": "促使智能化朝着有利于创造技能劳动岗位的方向发展，要加大对非垄断行业智能化改造的",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 72,
+    "page_no": 14,
+    "quote": "，加快建设人才强国；积极推进新型工业化，加快建设制造强国。本文以2016一20",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 72,
+    "page_no": 16,
+    "quote": "制造强国战略下，推动制造业高端化智能化是增强核心竞争力、实现制造业高质量发展的内在要求。工业机器人能",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 71,
+    "page_no": 11,
+    "quote": "，科学技术的不断突破使得人类社会的生产力和总体收人水平迅速提高。值得注意的是，技术",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 71,
+    "page_no": 12,
+    "quote": "垄断行业的盈利能力，强化其资本密集度优势，使垄断行业获得更",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 72,
+    "page_no": 4,
+    "quote": "高技能劳动力平均工资=（企业薪酬总额-低技能劳动力人数×低技能劳动力工资水平）/高技能劳",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 72,
+    "page_no": 8,
+    "quote": "实现经济高质量发展提供了理论依据和政策参考。[关键词］人才引进政策；劳动力优化配置；",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "wrong_page",
+    "paper_id": 71,
+    "page_no": 5,
+    "quote": "理过程中的人机交互，以及由高水平劳动力“赋予”机器的知识分析理解能力和自我决策等能力，对能够操",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 72,
+    "page_no": 17,
+    "quote": "障住房，助力人才政策顺利实施，破业收入差距产生更为显著的提升效果。本文具",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 71,
+    "page_no": 14,
+    "quote": "*0.0144***0.12加技能劳动力占比的方式改变行业间技能密度差异，从",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 71,
+    "page_no": 19,
+    "quote": "trieshaveusedindustrialr表年份。被解释变量Robot.c代表企",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 72,
+    "page_no": 14,
+    "quote": "业研发创新中具有至关重要的作用（Gri3，即行业层面较高的垄断程度",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 72,
+    "page_no": 16,
+    "quote": "进政策对周边城市的虹吸效应。具体地，本文作用并不明显。关注Talent_Growth、T",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 71,
+    "page_no": 11,
+    "quote": "企业资产总计占规模以上工业企业资产总计的比重表示业收入优势的具体途径与原因。通",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 71,
+    "page_no": 12,
+    "quote": "具专业性、操作性与技术性，男ot。借鉴GraetzandM",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 72,
+    "page_no": 4,
+    "quote": "等，2023），因此，技术章编号］1006-480X（202501-",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 72,
+    "page_no": 8,
+    "quote": "文可能存在的内生性问题是，各城市为了提业劳动力技能结构并提升技能溢价，",
+    "absent_from_chunk": true,
+    "match": null
+   },
+   {
+    "variant": "cross_doc",
+    "paper_id": 71,
+    "page_no": 5,
+    "quote": "处于劣势地位。正如Dauthetal.（20人技术创新策源地、高端制造集聚地和集成应用新高地",
+    "absent_from_chunk": true,
+    "match": null
+   }
+  ]
+ },
+ "summary": {
+  "text": {
+   "pos_n": 30,
+   "pos_accepted": 30,
+   "pos_recall": 1.0,
+   "neg_n": 30,
+   "neg_all_absent": 30,
+   "neg_false_accept": 0,
+   "by_variant": {
+    "tamper_word": {
+     "n": 10,
+     "fa": 0
+    },
+    "wrong_page": {
+     "n": 10,
+     "fa": 0
+    },
+    "cross_doc": {
+     "n": 10,
+     "fa": 0
+    }
+   },
+   "false_positives": []
+  },
+  "ocr": {
+   "pos_n": 30,
+   "pos_accepted": 30,
+   "pos_recall": 1.0,
+   "neg_n": 30,
+   "neg_all_absent": 30,
+   "neg_false_accept": 0,
+   "by_variant": {
+    "tamper_word": {
+     "n": 10,
+     "fa": 0
+    },
+    "wrong_page": {
+     "n": 10,
+     "fa": 0
+    },
+    "cross_doc": {
+     "n": 10,
+     "fa": 0
+    }
+   },
+   "false_positives": []
+  }
+ }
+}

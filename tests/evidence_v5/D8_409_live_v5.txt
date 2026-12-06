@@ -1,0 +1,2 @@
+HTTP/1.1 409 Conflict
+{"code":"task_conflict","message_zh":"已有分析任务进行中，请等待完成或取消（单活跃任务）","level":"warning","retryable":true}

@@ -1,0 +1,96 @@
+{
+ "terms": [
+  {
+   "text": "证据",
+   "tip": "原文中能直接核对的一句话；带文献、页码、维度与引句，可点回原文。",
+   "tabIndex": 0,
+   "hover": {
+    "opacity": "1",
+    "visibility": "visible",
+    "content": "\"原文中能直接核对的一句话；带文献、页码、维度与引句，可点回原文。\"",
+    "rect": {
+     "x": 364,
+     "y": 182.125,
+     "width": 26,
+     "height": 19.59375,
+     "top": 182.125,
+     "right": 390,
+     "bottom": 201.71875,
+     "left": 364
+    }
+   },
+   "clickOpen": true,
+   "enterOpen": true
+  },
+  {
+   "text": "缺口",
+   "tip": "现有研究没回答的问题、结论相互冲突之处，或结论成立条件尚未被检验的地方；分「未覆盖 / 结论冲突 / 边界未验证」三类。",
+   "tabIndex": 0,
+   "hover": {
+    "opacity": "1",
+    "visibility": "visible",
+    "content": "\"现有研究没回答的问题、结论相互冲突之处，或结论成立条件尚未被检验的地方；分「未",
+    "rect": {
+     "x": 408,
+     "y": 182.125,
+     "width": 26,
+     "height": 19.59375,
+     "top": 182.125,
+     "right": 434,
+     "bottom": 201.71875,
+     "left": 408
+    }
+   },
+   "clickOpen": true,
+   "enterOpen": true
+  },
+  {
+   "text": "边界条件",
+   "tip": "结论在什么条件、样本或数据层级下才成立；边界未验证意味着换个样本或情境可能失效，是值得研究的地方。",
+   "tabIndex": 0,
+   "hover": {
+    "opacity": "1",
+    "visibility": "visible",
+    "content": "\"结论在什么条件、样本或数据层级下才成立；边界未验证意味着换个样本或情境可能失效",
+    "rect": {
+     "x": 452,
+     "y": 182.125,
+     "width": 50,
+     "height": 19.59375,
+     "top": 182.125,
+     "right": 502,
+     "bottom": 201.71875,
+     "left": 452
+    }
+   },
+   "clickOpen": true,
+   "enterOpen": true
+  },
+  {
+   "text": "研究机会型",
+   "tip": "本文归纳缺口的口径：只找「可以做成研究选题」的缺口，每条缺口都配证据链，而不是泛泛的不足。",
+   "tabIndex": 0,
+   "hover": {
+    "opacity": "1",
+    "visibility": "visible",
+    "content": "\"本文归纳缺口的口径：只找「可以做成研究选题」的缺口，每条缺口都配证据链，而不是",
+    "rect": {
+     "x": 520,
+     "y": 182.125,
+     "width": 62,
+     "height": 19.59375,
+     "top": 182.125,
+     "right": 582,
+     "bottom": 201.71875,
+     "left": 520
+    }
+   },
+   "clickOpen": true,
+   "enterOpen": true
+  }
+ ],
+ "termBarVisible": true,
+ "englishButtons": [],
+ "links": [],
+ "errors": []
+}

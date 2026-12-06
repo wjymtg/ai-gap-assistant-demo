@@ -1,0 +1,155 @@
+{
+  "base": "http://127.0.0.1:8777",
+  "steps": [
+    {
+      "name": "health",
+      "ok": true,
+      "detail": {
+        "ok": true,
+        "mode": "test",
+        "db": "/Users/wangjiuyang/Documents/source/paper/06-MVP/data/app.db",
+        "schema_version": "1",
+        "papers": 0,
+        "llm_configured": true,
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "ocr_importable": true,
+        "active_task": null,
+        "testset_available": true
+      }
+    },
+    {
+      "name": "testset_import",
+      "ok": true,
+      "detail": {
+        "total": 58,
+        "added": 58,
+        "task_id": 1,
+        "parsed": false
+      }
+    },
+    {
+      "name": "upload",
+      "ok": true,
+      "detail": {
+        "results": [
+          {
+            "status": "added",
+            "filename": "A1_郑世林等_生成式人工智能如何影响中国劳动力薪资.pdf",
+            "paper_id": 59,
+            "message_zh": "已加入清单"
+          },
+          {
+            "status": "added",
+            "filename": "N20_工业智能化、劳动力技能结构与行业收入差距_2025.pdf",
+            "paper_id": 60,
+            "message_zh": "已加入清单"
+          }
+        ],
+        "added": 2,
+        "duplicates": 0,
+        "errors": 0
+      }
+    },
+    {
+      "name": "task_done",
+      "ok": true,
+      "detail": {
+        "state": "completed",
+        "stage": "idea",
+        "error_code": null,
+        "warnings": [
+          "evidence_discarded",
+          "evidence_discarded"
+        ],
+        "seconds": 614
+      }
+    },
+    {
+      "name": "papers_status",
+      "ok": true,
+      "detail": [
+        [
+          "A1_郑世林等_生成式人工智能如何影",
+          "parsed",
+          47,
+          46
+        ],
+        [
+          "N20_工业智能化、劳动力技能结构与",
+          "ocr",
+          19,
+          19
+        ]
+      ]
+    },
+    {
+      "name": "evidence",
+      "ok": true,
+      "detail": {
+        "count": 65,
+        "ocr": 19,
+        "cross_page": 0
+      }
+    },
+    {
+      "name": "gaps",
+      "ok": true,
+      "detail": {
+        "active": 10,
+        "reference": 0,
+        "types": [
+          "boundary",
+          "uncovered"
+        ]
+      }
+    },
+    {
+      "name": "ideas",
+      "ok": true,
+      "detail": {
+        "count": 10,
+        "gaps_with_idea": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "name": "page_image",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "ctype": "image/png",
+        "w": "513.07",
+        "h": "725.67",
+        "bytes": 240053
+      }
+    },
+    {
+      "name": "page_boxes",
+      "ok": 513.0709228515625,
+      "detail": {
+        "w": 513.0709228515625,
+        "h": 725.6693115234375,
+        "text_source": "text",
+        "journal_no": "214",
+        "evidence": 7
+      }
+    },
+    {
+      "name": "persisted",
+      "ok": true,
+      "detail": {
+        "count": 65
+      }
+    }
+  ]
+}

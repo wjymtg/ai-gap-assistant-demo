@@ -1,0 +1,21 @@
+total 340 scan 44 sample 20 pass 13
+304 71 9 ocr repro True span True boxes 2 ov True
+340 72 15 ocr repro True span False boxes 3 ov True
+298 71 2 ocr repro True span True boxes 5 ov True
+319 71 16 ocr repro True span False boxes 3 ov True
+318 71 17 ocr repro True span True boxes 3 ov True
+316 71 16 ocr repro True span False boxes 3 ov True
+300 71 2 ocr repro True span False boxes 3 ov True
+306 71 10 ocr repro True span False boxes 3 ov True
+334 72 16 ocr repro True span False boxes 2 ov True
+297 71 1 ocr repro True span False boxes 3 ov True
+106 61 30 text repro True span True boxes 0 ov None
+51 60 3 text repro True span True boxes 0 ov None
+121 62 14 text repro True span True boxes 0 ov None
+176 64 23 text repro True span True boxes 0 ov None
+196 65 19 text repro True span True boxes 0 ov None
+138 63 2 text repro True span True boxes 0 ov None
+36 59 40 text repro True span True boxes 0 ov None
+263 68 5 text repro True span True boxes 0 ov None
+295 70 11 text repro True span True boxes 0 ov None
+16 59 15 text repro True span True boxes 0 ov None

@@ -1,0 +1,126 @@
+{
+ "rows": [
+  {
+   "gap_id": 1,
+   "gtype": "conflict",
+   "status": "active",
+   "primary": 239,
+   "paper_id": 67,
+   "page_no": 3,
+   "repro": true,
+   "span": true
+  },
+  {
+   "gap_id": 2,
+   "gtype": "conflict",
+   "status": "active",
+   "primary": 4,
+   "paper_id": 59,
+   "page_no": 1,
+   "repro": true,
+   "span": true
+  },
+  {
+   "gap_id": 3,
+   "gtype": "boundary",
+   "status": "active",
+   "primary": 239,
+   "paper_id": 67,
+   "page_no": 3,
+   "repro": true,
+   "span": true
+  },
+  {
+   "gap_id": 4,
+   "gtype": "boundary",
+   "status": "active",
+   "primary": 265,
+   "paper_id": 68,
+   "page_no": 1,
+   "repro": true,
+   "span": true
+  },
+  {
+   "gap_id": 5,
+   "gtype": "boundary",
+   "status": "active",
+   "primary": 136,
+   "paper_id": 63,
+   "page_no": 2,
+   "repro": true,
+   "span": true
+  },
+  {
+   "gap_id": 6,
+   "gtype": "boundary",
+   "status": "active",
+   "primary": 208,
+   "paper_id": 66,
+   "page_no": 4,
+   "repro": true,
+   "span": true
+  },
+  {
+   "gap_id": 7,
+   "gtype": "uncovered",
+   "status": "active",
+   "primary": 4,
+   "paper_id": 59,
+   "page_no": 1,
+   "repro": true,
+   "span": true
+  },
+  {
+   "gap_id": 8,
+   "gtype": "uncovered",
+   "status": "active",
+   "primary": 80,
+   "paper_id": 61,
+   "page_no": 1,
+   "repro": true,
+   "span": true
+  },
+  {
+   "gap_id": 9,
+   "gtype": "uncovered",
+   "status": "active",
+   "primary": 114,
+   "paper_id": 62,
+   "page_no": 1,
+   "repro": true,
+   "span": true
+  },
+  {
+   "gap_id": 10,
+   "gtype": "uncovered",
+   "status": "active",
+   "primary": 287,
+   "paper_id": 70,
+   "page_no": 3,
+   "repro": true,
+   "span": true
+  },
+  {
+   "gap_id": 11,
+   "gtype": "boundary",
+   "status": "active",
+   "primary": 281,
+   "paper_id": 69,
+   "page_no": 1,
+   "repro": true,
+   "span": true
+  },
+  {
+   "gap_id": 12,
+   "gtype": "conflict",
+   "status": "active",
+   "primary": 4,
+   "paper_id": 59,
+   "page_no": 1,
+   "repro": true,
+   "span": true
+  }
+ ],
+ "pass": 12,
+ "n": 12
+}

@@ -1,0 +1,20 @@
+/ len 5003 token_hit False
+/static/app.js len 40432 token_hit False
+/static/style.css len 14466 token_hit False
+/api/health len 217 token_hit False
+/api/papers len 38220 token_hit False
+/api/papers?source=upload len 8522 token_hit False
+/api/papers?source=testset len 29721 token_hit False
+/api/evidence len 25 token_hit False
+/api/gaps len 37 token_hit False
+/api/gaps?mode=active len 37 token_hit False
+/api/gaps?mode=reference len 40 token_hit False
+/api/ideas len 22 token_hit False
+/api/tasks len 477 token_hit False
+/api/tasks/2 len 6581 token_hit False
+/api/settings/budget len 91 token_hit False
+/api/tasks/active len 6573 token_hit False
+/api/papers/59 len 5589 token_hit False
+/api/papers/59/pages/1/boxes len 966 token_hit False
+/api/papers/59/pages/1/highlight?start=0&end=20 len 258 token_hit False
+TOTAL 0

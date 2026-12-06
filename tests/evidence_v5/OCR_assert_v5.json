@@ -1,0 +1,1105 @@
+{
+ "ocr_total": 44,
+ "no_box_ids": [],
+ "span_ne_box_ids": [],
+ "box_outside_span_ids": [],
+ "box_text_outside_quote_ids": [
+  297,
+  299,
+  300,
+  301,
+  302,
+  303,
+  305,
+  306,
+  307,
+  308,
+  309,
+  310,
+  311,
+  312,
+  313,
+  314,
+  315,
+  316,
+  317,
+  319,
+  320,
+  321,
+  322,
+  324,
+  325,
+  326,
+  327,
+  328,
+  329,
+  330,
+  331,
+  332,
+  333,
+  334,
+  335,
+  336,
+  337,
+  338,
+  340
+ ],
+ "span_ne_quote_ids": [
+  297,
+  299,
+  300,
+  301,
+  302,
+  303,
+  305,
+  306,
+  307,
+  308,
+  309,
+  310,
+  311,
+  312,
+  313,
+  314,
+  315,
+  316,
+  317,
+  319,
+  320,
+  321,
+  322,
+  324,
+  325,
+  326,
+  327,
+  328,
+  329,
+  330,
+  331,
+  332,
+  333,
+  334,
+  335,
+  336,
+  337,
+  338,
+  340
+ ],
+ "cross_line_count": 44,
+ "cross_line_ids": [
+  297,
+  298,
+  299,
+  300,
+  301,
+  302,
+  303,
+  304,
+  305,
+  306,
+  307,
+  308,
+  309,
+  310,
+  311,
+  312,
+  313,
+  314,
+  315,
+  316,
+  317,
+  318,
+  319,
+  320,
+  321,
+  322,
+  323,
+  324,
+  325,
+  326,
+  327,
+  328,
+  329,
+  330,
+  331,
+  332,
+  333,
+  334,
+  335,
+  336,
+  337,
+  338,
+  339,
+  340
+ ],
+ "rows": [
+  {
+   "id": 297,
+   "paper_id": 71,
+   "page_no": 1,
+   "no_box": false,
+   "box_count": 3,
+   "span_eq_box": true,
+   "char_span": [
+    91,
+    210
+   ],
+   "box_span": [
+    91,
+    210
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "本文将工业智能化变\n量纳入一个统一的行业收入差距分析框架，估计了工业智能化对中国工业行业收入差距\n的效应。"
+  },
+  {
+   "id": 298,
+   "paper_id": 71,
+   "page_no": 2,
+   "no_box": false,
+   "box_count": 5,
+   "span_eq_box": true,
+   "char_span": [
+    773,
+    887
+   ],
+   "box_span": [
+    773,
+    887
+   ],
+   "span_eq_quote": true,
+   "box_outside_span": false,
+   "box_text_outside_quote": false,
+   "box_joined_in_quote": true,
+   "cross_line": true,
+   "quote": "资料来源：根据相关年份《中国工业经济统计年\n鉴》《中国科技统计年鉴》《中国劳动统计年鉴》《中\n国统计年鉴》，以及国际机器人联合会（IFR）工业\n机器人数据库（2005一2019）数据整理，具体计算\n方"
+  },
+  {
+   "id": 299,
+   "paper_id": 71,
+   "page_no": 2,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    1111,
+    1207
+   ],
+   "box_span": [
+    1111,
+    1207
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "利用2005一2019年中国工业分行业数据，匹配国\n际机器人联合会（IFR)工业机器人数据库，基于宏观视角检验了工业智能化对行业收人差距的影响"
+  },
+  {
+   "id": 300,
+   "paper_id": 71,
+   "page_no": 2,
+   "no_box": false,
+   "box_count": 3,
+   "span_eq_box": true,
+   "char_span": [
+    931,
+    1066
+   ],
+   "box_span": [
+    931,
+    1066
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "在理论层面上，首次将工业智能化变量纳入现行的行业收人差距分析框架，具体\n分析了工业智能化通过行业劳动力技能结构、产品与技术创新能力等途径对收入差距的影响与作用机\n制，并通过中介效应模型进行验证。"
+  },
+  {
+   "id": 301,
+   "paper_id": 71,
+   "page_no": 1,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    170,
+    249
+   ],
+   "box_span": [
+    170,
+    249
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "研究发现，工业智能化总体上扩大了行业收入差距，应用上面临“低端化困局”，\n即在有效提升技能劳动力占比的同时，创造新技能劳动岗位的能力却较弱。"
+  },
+  {
+   "id": 302,
+   "paper_id": 71,
+   "page_no": 1,
+   "no_box": false,
+   "box_count": 3,
+   "span_eq_box": true,
+   "char_span": [
+    211,
+    329
+   ],
+   "box_span": [
+    211,
+    329
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "工业智能化主要通过提升技能溢价、扩大行业间技术创新能力差异与产品创新能力差异的方式影响\n行业间收入差距。"
+  },
+  {
+   "id": 303,
+   "paper_id": 71,
+   "page_no": 8,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    698,
+    786
+   ],
+   "box_span": [
+    698,
+    786
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "有必要在研究中进一步厘清工业智能化对不同垄\n断程度行业收人差距的影响是否存在异质性，以及异质性影响产生的原因。"
+  },
+  {
+   "id": 304,
+   "paper_id": 71,
+   "page_no": 9,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    1222,
+    1278
+   ],
+   "box_span": [
+    1222,
+    1278
+   ],
+   "span_eq_quote": true,
+   "box_outside_span": false,
+   "box_text_outside_quote": false,
+   "box_joined_in_quote": true,
+   "cross_line": true,
+   "quote": "为检验工业智能化对行业收入差距的影响，并考察劳动技能结构与技术创新能力在其中起到的中介作用，建立如下计量模型："
+  },
+  {
+   "id": 305,
+   "paper_id": 71,
+   "page_no": 10,
+   "no_box": false,
+   "box_count": 3,
+   "span_eq_box": true,
+   "char_span": [
+    343,
+    488
+   ],
+   "box_span": [
+    343,
+    488
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "本文采用的工业行业数据来自相关年份《中国工业经济统计年鉴》《中国科技统计年鉴》《中国劳动统计年鉴》以及《中国统计年鉴》，工业机器人数据来自IFR的中国分行业机器人存量与安装量指标。"
+  },
+  {
+   "id": 306,
+   "paper_id": 71,
+   "page_no": 10,
+   "no_box": false,
+   "box_count": 3,
+   "span_eq_box": true,
+   "char_span": [
+    97,
+    216
+   ],
+   "box_span": [
+    97,
+    216
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "为进一步验证以行业垄断为代表的行业特征变量在工业智能化影响行业收入差距的过程中所起到的作用，本文采用交互项回归的方式进行检验，交互项回归模型如下所示："
+  },
+  {
+   "id": 307,
+   "paper_id": 71,
+   "page_no": 12,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    853,
+    941
+   ],
+   "box_span": [
+    853,
+    941
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "本文以工具变量法缓解以上可能存在的内生性问题。参考王永钦和董雯（2020）的研究，以美国行业层面工业机器人应用为工具变量。"
+  },
+  {
+   "id": 308,
+   "paper_id": 71,
+   "page_no": 11,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    752,
+    843
+   ],
+   "box_span": [
+    752,
+    843
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "回归结果显示，以机器人存量密度Rob作为解释变量时，工业智能化均在1%的水平上扩大了行业收人差距。"
+  },
+  {
+   "id": 309,
+   "paper_id": 71,
+   "page_no": 14,
+   "no_box": false,
+   "box_count": 3,
+   "span_eq_box": true,
+   "char_span": [
+    1202,
+    1330
+   ],
+   "box_span": [
+    1202,
+    1330
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "结果显示，行业垄断程度、行业资本密集度与行业盈利能力等行业特征，均在工业智能化扩大行业收人差距过程中起到了显著的正向调节作用"
+  },
+  {
+   "id": 310,
+   "paper_id": 71,
+   "page_no": 12,
+   "no_box": false,
+   "box_count": 3,
+   "span_eq_box": true,
+   "char_span": [
+    767,
+    898
+   ],
+   "box_span": [
+    767,
+    898
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "一方面，由于以工业机器人代表的统计数据尚不完善，因此，可能存在测量误差问题；另一方面，尽管回归模型已经控制对行业收入差距存在重要影响的变量，但模型仍可能存在的遗漏变量问题。"
+  },
+  {
+   "id": 311,
+   "paper_id": 71,
+   "page_no": 8,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    921,
+    1002
+   ],
+   "box_span": [
+    921,
+    1002
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "特别需要指出的是，工业智能化并不会对行业垄断程度直接产生影响，因为行业断很大程度上 的中介渠道，与行业垄断相关的行业特征变量主要通过调节效应影响行业收入差距。"
+  },
+  {
+   "id": 312,
+   "paper_id": 71,
+   "page_no": 15,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    418,
+    502
+   ],
+   "box_span": [
+    418,
+    502
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "为了进一步验证假说3，检验工业智能化是否更有利于提升高垒断程度行业的盈利能力，并通\n过强化高垄断程度行业的资本密集度优势，扩大与其他行业间的收人差距。"
+  },
+  {
+   "id": 313,
+   "paper_id": 71,
+   "page_no": 16,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    1024,
+    1113
+   ],
+   "box_span": [
+    1024,
+    1113
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "利用2005一2019年中国工业行业数据，刻画了工业智能化应用影响行业收人差距的传导机制，并\n进一步分析了垄断行业的自身特征因素在工业智能化影响行业收人差距中所扮演的角色。"
+  },
+  {
+   "id": 314,
+   "paper_id": 71,
+   "page_no": 16,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    980,
+    1070
+   ],
+   "box_span": [
+    980,
+    1070
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "本文在现有研究的基础上，将工业智能化变量引人分析框架，\n利用2005一2019年中国工业行业数据"
+  },
+  {
+   "id": 315,
+   "paper_id": 71,
+   "page_no": 15,
+   "no_box": false,
+   "box_count": 3,
+   "span_eq_box": true,
+   "char_span": [
+    460,
+    555
+   ],
+   "box_span": [
+    460,
+    555
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "本部分按照垄断程度\n分组进行调节效应检验，如果假说成立，那么不同垄断程度组行业特征变量与智能化交互项的回归\n结果将存在差异。"
+  },
+  {
+   "id": 316,
+   "paper_id": 71,
+   "page_no": 16,
+   "no_box": false,
+   "box_count": 3,
+   "span_eq_box": true,
+   "char_span": [
+    1071,
+    1200
+   ],
+   "box_span": [
+    1071,
+    1200
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "研究发现：①智能化技术在工业行业的应用对行业收人差距具有显著的扩大效果，智能化对劳动力的影响\n体现为行业技能劳动力占比与技能溢价的显著提升，但并未带来技能劳动岗位数量的显著增长。"
+  },
+  {
+   "id": 317,
+   "paper_id": 71,
+   "page_no": 16,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    707,
+    797
+   ],
+   "box_span": [
+    707,
+    797
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "可以认为，以上分组回归结果进一步验证了假说3，即工业智能化更\n有利于强化垄断行业的盈利能力，发挥其资本密集度优势，从而扩大与其他行业间的收入差距"
+  },
+  {
+   "id": 318,
+   "paper_id": 71,
+   "page_no": 17,
+   "no_box": false,
+   "box_count": 3,
+   "span_eq_box": true,
+   "char_span": [
+    830,
+    961
+   ],
+   "box_span": [
+    830,
+    961
+   ],
+   "span_eq_quote": true,
+   "box_outside_span": false,
+   "box_text_outside_quote": false,
+   "box_joined_in_quote": true,
+   "cross_line": true,
+   "quote": "需要说明的是，在平台经济所具有的“自然垄断”优势加持下，以ChatGPT为代表的通用人工智\n能在互联网行业往往会引致更高程度的收入分配不平等。因此，未来智能化技术会对行业收入差\n距带来怎样的影响，以及"
+  },
+  {
+   "id": 319,
+   "paper_id": 71,
+   "page_no": 16,
+   "no_box": false,
+   "box_count": 3,
+   "span_eq_box": true,
+   "char_span": [
+    490,
+    619
+   ],
+   "box_span": [
+    490,
+    619
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "值得注意的是，在低垄断程度组中，工业智能化与行业资本密集度的交互项仅在5%的水平上显著，与假说预期一致，即工业智能化更有利于发挥垒\n断行业的资本密集度优势，进而扩大与其他行业间的收差距。"
+  },
+  {
+   "id": 320,
+   "paper_id": 72,
+   "page_no": 1,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    100,
+    182
+   ],
+   "box_span": [
+    100,
+    182
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "本文以2016一2019年多地出台的人才引进政策为准自\n然实验，研究人才引进政策是否能够提高制造业企业的智能化水平。"
+  },
+  {
+   "id": 321,
+   "paper_id": 72,
+   "page_no": 5,
+   "no_box": false,
+   "box_count": 3,
+   "span_eq_box": true,
+   "char_span": [
+    1036,
+    1168
+   ],
+   "box_span": [
+    1036,
+    1168
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "人才引进政策数据为手工搜集整理。具体来说，通过搜索关键词“年份+城市名+人才政策”，本\n文综合各地政府门户网站、各地政府人才网站、北大法宝数据库和其他网站的搜索结果，研读地方\n政府政策文件，最终确定地"
+  },
+  {
+   "id": 322,
+   "paper_id": 72,
+   "page_no": 5,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    830,
+    920
+   ],
+   "box_span": [
+    830,
+    920
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "本文以2016一2019年各城市出台的人才引进政策作为外生冲击，对2013一2019年中国沪深A\n股制造业上市公司采用工业机器人实现智能化生产的决策进行研究。"
+  },
+  {
+   "id": 323,
+   "paper_id": 72,
+   "page_no": 5,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    1283,
+    1355
+   ],
+   "box_span": [
+    1283,
+    1355
+   ],
+   "span_eq_quote": true,
+   "box_outside_span": false,
+   "box_text_outside_quote": false,
+   "box_joined_in_quote": true,
+   "cross_line": true,
+   "quote": "由于人才引进政策是2016年开始在各城市逐渐开展实施的，因此，为了检验人才引进政策对\n企业智能制造决策的影响，本文采用多期双重差分模型进行估计："
+  },
+  {
+   "id": 324,
+   "paper_id": 72,
+   "page_no": 2,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    1091,
+    1177
+   ],
+   "box_span": [
+    1091,
+    1177
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "研究发现，人才引进政策显著促进了企业智能化发展，\n表现为工业机器人的安装量大幅增加。"
+  },
+  {
+   "id": 325,
+   "paper_id": 72,
+   "page_no": 1,
+   "no_box": false,
+   "box_count": 4,
+   "span_eq_box": true,
+   "char_span": [
+    183,
+    342
+   ],
+   "box_span": [
+    183,
+    342
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "机制检验表明，人\n才引进政策大幅度增加了高技能劳动力供给，并且未抬高企业劳动雇佣成本，企业因而\n招聘了更多高技能劳动力，特别是与机器人相关的技术员工，为工业机器人应用提供了人\n才支撑。"
+  },
+  {
+   "id": 326,
+   "paper_id": 72,
+   "page_no": 1,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    303,
+    382
+   ],
+   "box_span": [
+    303,
+    382
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "进一步地，政策层面的异质性分析发现，当人才引进政策措施更多元化、更具针\n对性时，这种促进效应更强。"
+  },
+  {
+   "id": 327,
+   "paper_id": 72,
+   "page_no": 8,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    139,
+    237
+   ],
+   "box_span": [
+    139,
+    237
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "为验证双重差分模型的平行趋势假设，本文采用面板事件研究法\n（ClarkeandTapia-Schythe，2021），对人才引进政策实施各期的时间趋势进行检验。"
+  },
+  {
+   "id": 328,
+   "paper_id": 72,
+   "page_no": 8,
+   "no_box": false,
+   "box_count": 3,
+   "span_eq_box": true,
+   "char_span": [
+    1293,
+    1439
+   ],
+   "box_span": [
+    1293,
+    1439
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "而智联招聘提供了200多万条海量的企业招聘数据，属\n于增量信息，能够帮助本文更好地厘清人才引进政策优化劳动力结构的机制；智联招聘数据能够较好地覆\n盖上市公司，不仅提供了2013一2019年的上市公司招"
+  },
+  {
+   "id": 329,
+   "paper_id": 72,
+   "page_no": 8,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    1341,
+    1439
+   ],
+   "box_span": [
+    1341,
+    1439
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "智联招聘数据能够较好地覆\n盖上市公司，不仅提供了2013一2019年的上市公司招聘数据，对上市公司的覆盖范围也高达64.99%。"
+  },
+  {
+   "id": 330,
+   "paper_id": 72,
+   "page_no": 8,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    282,
+    365
+   ],
+   "box_span": [
+    282,
+    365
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "而在人才引进政策实施后，政策城市企业的工业机\n器人的安装量显著高于非政策城市企业，说明人才引进政策存在一定的智能化带动效应。"
+  },
+  {
+   "id": 331,
+   "paper_id": 72,
+   "page_no": 9,
+   "no_box": false,
+   "box_count": 3,
+   "span_eq_box": true,
+   "char_span": [
+    164,
+    300
+   ],
+   "box_span": [
+    164,
+    300
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "从第（2)列看，人才\n引进政策显著提高了技术员工占比，说明人才引进政策为企业提供了具备专业技能的人才，促进企\n业增加了技术员工雇佣。"
+  },
+  {
+   "id": 332,
+   "paper_id": 72,
+   "page_no": 11,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    944,
+    1032
+   ],
+   "box_span": [
+    944,
+    1032
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "从第（1）、（2)列可以看出，人才引进政\n策强度越高，则对企业智能化投资的促进效应越显著。"
+  },
+  {
+   "id": 333,
+   "paper_id": 72,
+   "page_no": 15,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    266,
+    338
+   ],
+   "box_span": [
+    266,
+    338
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "由表10第（3）、（4）可知，交互项Talent_Gov系数显著为正，说明政府干预可能会阻碍企业智能\n化进程，削弱人才引进政策的促进效应。"
+  },
+  {
+   "id": 334,
+   "paper_id": 72,
+   "page_no": 16,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    467,
+    556
+   ],
+   "box_span": [
+    467,
+    556
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "检验人才引进政策是否能够促进制造业企业智能化，并分析智能化带来的经济后果。"
+  },
+  {
+   "id": 335,
+   "paper_id": 72,
+   "page_no": 16,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    424,
+    513
+   ],
+   "box_span": [
+    424,
+    513
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "本文以手工整理的2016一2019年多地出台的人才引进政策为准自然实验"
+  },
+  {
+   "id": 336,
+   "paper_id": 72,
+   "page_no": 17,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    861,
+    948
+   ],
+   "box_span": [
+    861,
+    948
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "针对多期双重差分模型的异质性问题，现有研究还未能提供较为成熟的解决方案"
+  },
+  {
+   "id": 337,
+   "paper_id": 72,
+   "page_no": 16,
+   "no_box": false,
+   "box_count": 2,
+   "span_eq_box": true,
+   "char_span": [
+    514,
+    599
+   ],
+   "box_span": [
+    514,
+    599
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "研究发现，人才引进政策促进了政策城市的企业智能化进程。具体来说，人才引进政策显著提高了政策城市企业的工业机器人投资。"
+  },
+  {
+   "id": 338,
+   "paper_id": 72,
+   "page_no": 16,
+   "no_box": false,
+   "box_count": 3,
+   "span_eq_box": true,
+   "char_span": [
+    557,
+    685
+   ],
+   "box_span": [
+    557,
+    685
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "机制检验表明，人才引进政策通过吸引人才流入当地市场，增加了城市高水平人才供给，从而促使企业在不增加额外成本的情况下增加了对高技能劳动力的雇佣，优化了企业的劳动力配置。"
+  },
+  {
+   "id": 339,
+   "paper_id": 72,
+   "page_no": 17,
+   "no_box": false,
+   "box_count": 5,
+   "span_eq_box": true,
+   "char_span": [
+    775,
+    968
+   ],
+   "box_span": [
+    775,
+    968
+   ],
+   "span_eq_quote": true,
+   "box_outside_span": false,
+   "box_text_outside_quote": false,
+   "box_joined_in_quote": true,
+   "cross_line": true,
+   "quote": "本文的研究仍有一定的改进空间。一方面，对企业智能化水平的度量还存在不足，本文基于行业层面的工业机器人数据表征企业智能化水平，难以精确反映企业的智能化水平，未来将积极探索更精确的企业智能化表征指标；另一"
+  },
+  {
+   "id": 340,
+   "paper_id": 72,
+   "page_no": 15,
+   "no_box": false,
+   "box_count": 3,
+   "span_eq_box": true,
+   "char_span": [
+    219,
+    338
+   ],
+   "box_span": [
+    219,
+    338
+   ],
+   "span_eq_quote": false,
+   "box_outside_span": false,
+   "box_text_outside_quote": true,
+   "box_joined_in_quote": false,
+   "cross_line": true,
+   "quote": "政府干预水平低于中位数时GovInt取1，否则取0。由表10第（3）、（4）可知，交互项Talent_Gov系数显著为正，说明政府干预可能会阻碍企业智能化进程，削弱人才引进政策的促进效应。"
+  }
+ ]
+}

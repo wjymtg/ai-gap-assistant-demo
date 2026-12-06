@@ -1,0 +1,600 @@
+{
+ "seed": 20261130,
+ "total": 340,
+ "scan_total": 44,
+ "sample": [
+  {
+   "id": 304,
+   "paper_id": 71,
+   "page_no": 9,
+   "dim": "研究问题",
+   "text_source": "ocr",
+   "stored_page_repro": true,
+   "true_pages": [
+    9
+   ],
+   "span_ok": true,
+   "char_span": [
+    1222,
+    1278
+   ],
+   "box_count": 2,
+   "box_overlap_span": true,
+   "quote_len": 55,
+   "quote": "为检验工业智能化对行业收入差距的影响，并考察劳动技能结构与技术创新能力在其中起到的中介作用，建立如下计量模型：",
+   "stored_page_true": true,
+   "box_span": [
+    1222,
+    1278
+   ],
+   "span_eq_box": true,
+   "quote_in_span": true,
+   "box_line_lcs": [
+    40,
+    15
+   ],
+   "box_cover_ok": true
+  },
+  {
+   "id": 340,
+   "paper_id": 72,
+   "page_no": 15,
+   "dim": "边界条件",
+   "text_source": "ocr",
+   "stored_page_repro": true,
+   "true_pages": [
+    15
+   ],
+   "span_ok": false,
+   "char_span": [
+    219,
+    338
+   ],
+   "box_count": 3,
+   "box_overlap_span": true,
+   "quote_len": 94,
+   "quote": "政府干预水平低于中位数时GovInt取1，否则取0。由表10第（3）、（4）可知，交互项Talent_Gov系数显著为正，说明政府干预可能会阻碍企业智能化进程，削弱人才引进政策的促进效应。",
+   "stored_page_true": true,
+   "box_span": [
+    219,
+    338
+   ],
+   "span_eq_box": true,
+   "quote_in_span": true,
+   "box_line_lcs": [
+    23,
+    53,
+    18
+   ],
+   "box_cover_ok": true
+  },
+  {
+   "id": 298,
+   "paper_id": 71,
+   "page_no": 2,
+   "dim": "数据来源",
+   "text_source": "ocr",
+   "stored_page_repro": true,
+   "true_pages": [
+    2
+   ],
+   "span_ok": true,
+   "char_span": [
+    773,
+    887
+   ],
+   "box_count": 5,
+   "box_overlap_span": true,
+   "quote_len": 114,
+   "quote": "资料来源：根据相关年份《中国工业经济统计年\n鉴》《中国科技统计年鉴》《中国劳动统计年鉴》《中\n国统计年鉴》，以及国际机器人联合会（IFR）工业\n机器人数据库（2005一2019）数据整理，具体计算\n方法参见第三部分，以下各图同。",
+   "stored_page_true": true,
+   "box_span": [
+    773,
+    887
+   ],
+   "span_eq_box": true,
+   "quote_in_span": true,
+   "box_line_lcs": [
+    21,
+    24,
+    24,
+    26,
+    15
+   ],
+   "box_cover_ok": true
+  },
+  {
+   "id": 319,
+   "paper_id": 71,
+   "page_no": 16,
+   "dim": "边界条件",
+   "text_source": "ocr",
+   "stored_page_repro": true,
+   "true_pages": [
+    16
+   ],
+   "span_ok": false,
+   "char_span": [
+    490,
+    619
+   ],
+   "box_count": 3,
+   "box_overlap_span": true,
+   "quote_len": 93,
+   "quote": "值得注意的是，在低垄断程度组中，工业智能化与行业资本密集度的交互项仅在5%的水平上显著，与假说预期一致，即工业智能化更有利于发挥垒\n断行业的资本密集度优势，进而扩大与其他行业间的收差距。",
+   "stored_page_true": true,
+   "box_span": [
+    490,
+    619
+   ],
+   "span_eq_box": true,
+   "quote_in_span": true,
+   "box_line_lcs": [
+    22,
+    43,
+    27
+   ],
+   "box_cover_ok": true
+  },
+  {
+   "id": 318,
+   "paper_id": 71,
+   "page_no": 17,
+   "dim": "局限",
+   "text_source": "ocr",
+   "stored_page_repro": true,
+   "true_pages": [
+    17
+   ],
+   "span_ok": true,
+   "char_span": [
+    830,
+    961
+   ],
+   "box_count": 3,
+   "box_overlap_span": true,
+   "quote_len": 131,
+   "quote": "需要说明的是，在平台经济所具有的“自然垄断”优势加持下，以ChatGPT为代表的通用人工智\n能在互联网行业往往会引致更高程度的收入分配不平等。因此，未来智能化技术会对行业收入差\n距带来怎样的影响，以及如何在智能化时代规范收人分配秩序进而促进公平，值得进一步研究。",
+   "stored_page_true": true,
+   "box_span": [
+    830,
+    961
+   ],
+   "span_eq_box": true,
+   "quote_in_span": true,
+   "box_line_lcs": [
+    45,
+    42,
+    42
+   ],
+   "box_cover_ok": true
+  },
+  {
+   "id": 316,
+   "paper_id": 71,
+   "page_no": 16,
+   "dim": "核心结论",
+   "text_source": "ocr",
+   "stored_page_repro": true,
+   "true_pages": [
+    16
+   ],
+   "span_ok": false,
+   "char_span": [
+    1071,
+    1200
+   ],
+   "box_count": 3,
+   "box_overlap_span": true,
+   "quote_len": 89,
+   "quote": "研究发现：①智能化技术在工业行业的应用对行业收人差距具有显著的扩大效果，智能化对劳动力的影响\n体现为行业技能劳动力占比与技能溢价的显著提升，但并未带来技能劳动岗位数量的显著增长。",
+   "stored_page_true": true,
+   "box_span": [
+    1071,
+    1200
+   ],
+   "span_eq_box": true,
+   "quote_in_span": true,
+   "box_line_lcs": [
+    6,
+    43,
+    42
+   ],
+   "box_cover_ok": true
+  },
+  {
+   "id": 300,
+   "paper_id": 71,
+   "page_no": 2,
+   "dim": "方法",
+   "text_source": "ocr",
+   "stored_page_repro": true,
+   "true_pages": [
+    2
+   ],
+   "span_ok": false,
+   "char_span": [
+    931,
+    1066
+   ],
+   "box_count": 3,
+   "box_overlap_span": true,
+   "quote_len": 97,
+   "quote": "在理论层面上，首次将工业智能化变量纳入现行的行业收人差距分析框架，具体\n分析了工业智能化通过行业劳动力技能结构、产品与技术创新能力等途径对收入差距的影响与作用机\n制，并通过中介效应模型进行验证。",
+   "stored_page_true": true,
+   "box_span": [
+    931,
+    1066
+   ],
+   "span_eq_box": true,
+   "quote_in_span": true,
+   "box_line_lcs": [
+    35,
+    44,
+    16
+   ],
+   "box_cover_ok": true
+  },
+  {
+   "id": 306,
+   "paper_id": 71,
+   "page_no": 10,
+   "dim": "方法",
+   "text_source": "ocr",
+   "stored_page_repro": true,
+   "true_pages": [
+    10
+   ],
+   "span_ok": false,
+   "char_span": [
+    97,
+    216
+   ],
+   "box_count": 3,
+   "box_overlap_span": true,
+   "quote_len": 75,
+   "quote": "为进一步验证以行业垄断为代表的行业特征变量在工业智能化影响行业收入差距的过程中所起到的作用，本文采用交互项回归的方式进行检验，交互项回归模型如下所示：",
+   "stored_page_true": true,
+   "box_span": [
+    97,
+    216
+   ],
+   "span_eq_box": true,
+   "quote_in_span": true,
+   "box_line_lcs": [
+    5,
+    42,
+    29
+   ],
+   "box_cover_ok": true
+  },
+  {
+   "id": 334,
+   "paper_id": 72,
+   "page_no": 16,
+   "dim": "研究问题",
+   "text_source": "ocr",
+   "stored_page_repro": true,
+   "true_pages": [
+    16
+   ],
+   "span_ok": false,
+   "char_span": [
+    467,
+    556
+   ],
+   "box_count": 2,
+   "box_overlap_span": true,
+   "quote_len": 37,
+   "quote": "检验人才引进政策是否能够促进制造业企业智能化，并分析智能化带来的经济后果。",
+   "stored_page_true": true,
+   "box_span": [
+    467,
+    556
+   ],
+   "span_eq_box": true,
+   "quote_in_span": true,
+   "box_line_lcs": [
+    18,
+    19
+   ],
+   "box_cover_ok": true
+  },
+  {
+   "id": 297,
+   "paper_id": 71,
+   "page_no": 1,
+   "dim": "研究问题",
+   "text_source": "ocr",
+   "stored_page_repro": true,
+   "true_pages": [
+    1
+   ],
+   "span_ok": false,
+   "char_span": [
+    91,
+    210
+   ],
+   "box_count": 3,
+   "box_overlap_span": true,
+   "quote_len": 53,
+   "quote": "本文将工业智能化变\n量纳入一个统一的行业收入差距分析框架，估计了工业智能化对中国工业行业收入差距\n的效应。",
+   "stored_page_true": true,
+   "box_span": [
+    91,
+    210
+   ],
+   "span_eq_box": true,
+   "quote_in_span": true,
+   "box_line_lcs": [
+    9,
+    38,
+    6
+   ],
+   "box_cover_ok": true
+  },
+  {
+   "id": 106,
+   "paper_id": 61,
+   "page_no": 30,
+   "dim": "方法",
+   "text_source": "text",
+   "stored_page_repro": true,
+   "true_pages": [
+    30
+   ],
+   "span_ok": true,
+   "char_span": [
+    795,
+    959
+   ],
+   "box_count": 0,
+   "box_overlap_span": null,
+   "quote_len": 164,
+   "quote": "We employ a quasi-natural experiment\ndesign centered on the establishment of China’s“New-Generation Artificial Intelligence Innovation\nand Development Pilot Zones”.",
+   "stored_page_true": true,
+   "box_span": null,
+   "span_eq_box": false,
+   "quote_in_span": true,
+   "box_line_lcs": [],
+   "box_cover_ok": true
+  },
+  {
+   "id": 51,
+   "paper_id": 60,
+   "page_no": 3,
+   "dim": "方法",
+   "text_source": "text",
+   "stored_page_repro": true,
+   "true_pages": [
+    3
+   ],
+   "span_ok": true,
+   "char_span": [
+    1003,
+    1096
+   ],
+   "box_count": 0,
+   "box_overlap_span": null,
+   "quote_len": 92,
+   "quote": "③在研究方法上，利用中国家庭追踪调查（CFPS）数据中微观个体受教育年限及所属职业、行业信息，构建了19个行业门\n类的过度教育率指标，并利用行业信息将其与同期A股上市公司数据进行匹配。",
+   "stored_page_true": true,
+   "box_span": null,
+   "span_eq_box": false,
+   "quote_in_span": true,
+   "box_line_lcs": [],
+   "box_cover_ok": true
+  },
+  {
+   "id": 121,
+   "paper_id": 62,
+   "page_no": 14,
+   "dim": "边界条件",
+   "text_source": "text",
+   "stored_page_repro": true,
+   "true_pages": [
+    14
+   ],
+   "span_ok": true,
+   "char_span": [
+    177,
+    338
+   ],
+   "box_count": 0,
+   "box_overlap_span": null,
+   "quote_len": 157,
+   "quote": "考虑到人工智能技术的发展相对较晚，Felten et al.（2021）提出的人工智能暴露指数也是基于2010年以来人工智能取得进展的应用领域构建的，本文使用的人工智能暴露指数与2005年、2010年样本中女性就业比例的关系参考价值有限。因此，关于人工智能暴露程度与女性就业比例的结果，应主要参考2015年的数据。",
+   "stored_page_true": true,
+   "box_span": null,
+   "span_eq_box": false,
+   "quote_in_span": true,
+   "box_line_lcs": [],
+   "box_cover_ok": true
+  },
+  {
+   "id": 176,
+   "paper_id": 64,
+   "page_no": 23,
+   "dim": "边界条件",
+   "text_source": "text",
+   "stored_page_repro": true,
+   "true_pages": [
+    23
+   ],
+   "span_ok": true,
+   "char_span": [
+    981,
+    1052
+   ],
+   "box_count": 0,
+   "box_overlap_span": null,
+   "quote_len": 71,
+   "quote": "the effects are\ncharacterized with significant spatial heterogeneities.",
+   "stored_page_true": true,
+   "box_span": null,
+   "span_eq_box": false,
+   "quote_in_span": true,
+   "box_line_lcs": [],
+   "box_cover_ok": true
+  },
+  {
+   "id": 196,
+   "paper_id": 65,
+   "page_no": 19,
+   "dim": "边界条件",
+   "text_source": "text",
+   "stored_page_repro": true,
+   "true_pages": [
+    19
+   ],
+   "span_ok": true,
+   "char_span": [
+    221,
+    303
+   ],
+   "box_count": 0,
+   "box_overlap_span": null,
+   "quote_len": 80,
+   "quote": "当行业自动化替代风险突破0.68临界值（|b0/b1|）时，行业在自动化技术冲击下萎缩。相反地，当行业平均替代概率小于0.68时，总体上行业就业呈相对扩张趋势。",
+   "stored_page_true": true,
+   "box_span": null,
+   "span_eq_box": false,
+   "quote_in_span": true,
+   "box_line_lcs": [],
+   "box_cover_ok": true
+  },
+  {
+   "id": 138,
+   "paper_id": 63,
+   "page_no": 2,
+   "dim": "核心结论",
+   "text_source": "text",
+   "stored_page_repro": true,
+   "true_pages": [
+    2
+   ],
+   "span_ok": true,
+   "char_span": [
+    575,
+    635
+   ],
+   "box_count": 0,
+   "box_overlap_span": null,
+   "quote_len": 60,
+   "quote": "研究发现，大语言模型对招聘总量需求无明显影响，显著增加\n了互补型职业的需求，提高了招聘薪资水平、学历要求及工作年限门槛。",
+   "stored_page_true": true,
+   "box_span": null,
+   "span_eq_box": false,
+   "quote_in_span": true,
+   "box_line_lcs": [],
+   "box_cover_ok": true
+  },
+  {
+   "id": 36,
+   "paper_id": 59,
+   "page_no": 40,
+   "dim": "数据来源",
+   "text_source": "text",
+   "stored_page_repro": true,
+   "true_pages": [
+    40
+   ],
+   "span_ok": true,
+   "char_span": [
+    169,
+    252
+   ],
+   "box_count": 0,
+   "box_overlap_span": null,
+   "quote_len": 81,
+   "quote": "2024年人力资源和社会保障部共新增19种职业类别，其中智能网联汽车装调运维员、云网智能运维员、生成式人工智能系统应用员等9种职业类别和生成式人工智能技术相关①。",
+   "stored_page_true": true,
+   "box_span": null,
+   "span_eq_box": false,
+   "quote_in_span": true,
+   "box_line_lcs": [],
+   "box_cover_ok": true
+  },
+  {
+   "id": 263,
+   "paper_id": 68,
+   "page_no": 5,
+   "dim": "方法",
+   "text_source": "text",
+   "stored_page_repro": true,
+   "true_pages": [
+    5
+   ],
+   "span_ok": true,
+   "char_span": [
+    709,
+    794
+   ],
+   "box_count": 0,
+   "box_overlap_span": null,
+   "quote_len": 85,
+   "quote": "考虑到AI_Shockjt对企业不同类别员工的平均工资和收入差距的影响可能受到遗漏变量等\n内生性干扰从而产生估计偏差，本文采用两阶段最小二乘法（2SLS）克服内生性问题。",
+   "stored_page_true": true,
+   "box_span": null,
+   "span_eq_box": false,
+   "quote_in_span": true,
+   "box_line_lcs": [],
+   "box_cover_ok": true
+  },
+  {
+   "id": 295,
+   "paper_id": 70,
+   "page_no": 11,
+   "dim": "边界条件",
+   "text_source": "text",
+   "stored_page_repro": true,
+   "true_pages": [
+    11
+   ],
+   "span_ok": true,
+   "char_span": [
+    975,
+    1272
+   ],
+   "box_count": 0,
+   "box_overlap_span": null,
+   "quote_len": 298,
+   "quote": "The second is related\nto the tax policies adopted in the United States and other Western nations, which\nsubsidize capital and investment while taxing employment. This makes using machines\ninstead of labor more proﬁtable, and these profits encourage not just automation but\nalso automation research.",
+   "stored_page_true": true,
+   "box_span": null,
+   "span_eq_box": false,
+   "quote_in_span": true,
+   "box_line_lcs": [],
+   "box_cover_ok": true
+  },
+  {
+   "id": 16,
+   "paper_id": 59,
+   "page_no": 15,
+   "dim": "方法",
+   "text_source": "text",
+   "stored_page_repro": true,
+   "true_pages": [
+    15
+   ],
+   "span_ok": true,
+   "char_span": [
+    761,
+    806
+   ],
+   "box_count": 0,
+   "box_overlap_span": null,
+   "quote_len": 44,
+   "quote": "本文采用强度双重差分法检验了生成式人工智能对劳动力薪资水平影响，基准回归结果如表2所示。",
+   "stored_page_true": true,
+   "box_span": null,
+   "span_eq_box": false,
+   "quote_in_span": true,
+   "box_line_lcs": [],
+   "box_cover_ok": true
+  }
+ ],
+ "pass_strict": 20,
+ "pass_legacy": 13,
+ "fail_ids": []
+}

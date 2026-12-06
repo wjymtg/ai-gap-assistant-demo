@@ -1,0 +1,53 @@
+{
+ "api": {
+  "papers": 14,
+  "testset": 58,
+  "evidence": 340,
+  "gaps_active": 12,
+  "gaps_reference": 0,
+  "ideas": 12,
+  "tasks": [
+   [
+    2,
+    "completed",
+    "idea"
+   ],
+   [
+    1,
+    "completed",
+    "meta"
+   ]
+  ],
+  "active_task": null
+ },
+ "db": {
+  "papers": {
+   "n": 72,
+   "sha": "c69932b6d2d6e8124a27eb99e8e1e049c36a73d81b6e9e796c72a309be9442e6"
+  },
+  "pages": {
+   "n": 336,
+   "sha": "1edc680d18f3e1c7bc70ef14352345d380e72e1bf7e5804890288674a15b8772"
+  },
+  "evidence": {
+   "n": 340,
+   "sha": "f4f5e554c9ce6c90db56188d10ded092cc755afdefff90a65ee4b54d3510cc57"
+  },
+  "gaps": {
+   "n": 12,
+   "sha": "5858edd0cde875a71f9c049f3f1216aa5d1d37911c25433d4fa2f9a74465afc5"
+  },
+  "gap_evidence": {
+   "n": 24,
+   "sha": "9b9452432ab0db8b1c92778c3d3b3b3b041e83bb1ce30aa4c9507e34fe789e0a"
+  },
+  "ideas": {
+   "n": 12,
+   "sha": "a30b538b980bebfc71786a4563f197b9266539ef13871bd79e16bf417d9eb169"
+  },
+  "summaries": {
+   "n": 14,
+   "sha": "1c329b80ef8bd85eae47b559e337358536c64da3e10c8b4ce95dd3852e7af589"
+  }
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "counts": {
+  "papers": 14,
+  "evidence": 340,
+  "gaps": 12,
+  "active": 12,
+  "reference": 0,
+  "ignored": 0,
+  "ideas": 12,
+  "summaries": 14
+ },
+ "evidence_by_paper": {
+  "59": 47,
+  "60": 28,
+  "61": 34,
+  "62": 24,
+  "63": 15,
+  "64": 28,
+  "65": 24,
+  "66": 33,
+  "67": 26,
+  "68": 14,
+  "69": 13,
+  "70": 10,
+  "71": 23,
+  "72": 21
+ },
+ "evidence_lower_bounds": {
+  "59": {
+   "actual": 47,
+   "min": 3,
+   "pass": true
+  },
+  "60": {
+   "actual": 28,
+   "min": 2,
+   "pass": true
+  },
+  "61": {
+   "actual": 34,
+   "min": 2,
+   "pass": true
+  },
+  "62": {
+   "actual": 24,
+   "min": 2,
+   "pass": true
+  },
+  "63": {
+   "actual": 15,
+   "min": 3,
+   "pass": true
+  },
+  "64": {
+   "actual": 28,
+   "min": 2,
+   "pass": true
+  },
+  "65": {
+   "actual": 24,
+   "min": 2,
+   "pass": true
+  },
+  "66": {
+   "actual": 33,
+   "min": 2,
+   "pass": true
+  },
+  "67": {
+   "actual": 26,
+   "min": 2,
+   "pass": true
+  },
+  "68": {
+   "actual": 14,
+   "min": 2,
+   "pass": true
+  },
+  "69": {
+   "actual": 13,
+   "min": 2,
+   "pass": true
+  },
+  "70": {
+   "actual": 10,
+   "min": 2,
+   "pass": true
+  },
+  "71": {
+   "actual": 23,
+   "min": 1,
+   "pass": true
+  },
+  "72": {
+   "actual": 21,
+   "min": 1,
+   "pass": true
+  }
+ },
+ "evidence_scan": 44,
+ "evidence_cross": 0,
+ "evidence_stored_repro": 340,
+ "evidence_span_ok": 301,
+ "evidence_bad_ids": [
+  297,
+  301,
+  302,
+  299,
+  300,
+  303,
+  311,
+  305,
+  306,
+  308,
+  307,
+  310,
+  309,
+  312,
+  315,
+  313,
+  314,
+  316,
+  317,
+  319,
+  320,
+  325,
+  326,
+  324,
+  321,
+  322,
+  327,
+  328,
+  329,
+  330,
+  331,
+  332,
+  333,
+  340,
+  334,
+  335,
+  337,
+  338,
+  336
+ ],
+ "evidence_wrong_page_ids": []
+}
+GAPS
+1 conflict active ev 2 pairs 2 primary False conflict True 工业机器人工资效应方向冲突
+2 conflict active ev 2 pairs 2 primary False conflict True 生成式AI与LLM薪资方向冲突
+3 boundary active ev 2 pairs 2 primary True conflict False 机器人工资正效应的部门边界
+4 boundary active ev 2 pairs 2 primary True conflict False 企业AI收入差距效应的制度边界
+5 boundary active ev 2 pairs 2 primary True conflict False LLM招聘影响的时期边界
+6 boundary active ev 2 pairs 2 primary True conflict False 人机适配机制的任务层级边界
+7 uncovered active ev 2 pairs 2 primary True conflict False 生成式AI失业风险未被回答
+8 uncovered active ev 2 pairs 2 primary True conflict False 不同AI技术的部门再配置比较
+9 uncovered active ev 2 pairs 2 primary True conflict False 数字技术就业性别差异的因果识别
+10 uncovered active ev 2 pairs 2 primary True conflict False AI方向选择的市场纠正能力
+11 boundary active ev 2 pairs 2 primary True conflict False 机器人就业回流的样本与资源边界
+12 conflict active ev 2 pairs 2 primary False conflict True 生成式AI对岗位薪资的影响
+IDEAS [(1, 1, 'active', True, True, 2), (2, 2, 'active', True, True, 2), (3, 3, 'active', True, True, 2), (4, 4, 'active', True, True, 2), (5, 5, 'active', True, True, 2), (6, 6, 'active', True, True, 2), (7, 7, 'active', True, True, 2), (8, 8, 'active', True, True, 2), (9, 9, 'active', True, True, 2), (10, 10, 'active', True, True, 2), (11, 11, 'active', True, True, 2), (12, 12, 'active', True, True, 2)]

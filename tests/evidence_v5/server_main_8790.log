@@ -1,0 +1,978 @@
+INFO:     Started server process [9351]
+INFO:     Waiting for application startup.
+2026-11-30 17:49:29,955 INFO mvp.main: AI 缺口挖掘助手启动：mode=test db=/tmp/accept-data6/app.db
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8790 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56357 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56358 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56359 - "POST /api/testset/import HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56360 - "POST /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56361 - "POST /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56362 - "POST /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56364 - "POST /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56365 - "POST /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56366 - "POST /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56367 - "POST /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56368 - "POST /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56369 - "POST /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56370 - "POST /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56371 - "POST /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56372 - "POST /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56373 - "POST /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56374 - "POST /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56397 - "POST /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56421 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56476 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56584 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56646 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56650 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56706 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56711 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56766 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56771 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:51:37,260 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 17:51:39,665 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 17:51:41,001 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 17:51:43,948 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 17:51:45,485 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 17:51:47,625 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:56835 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:51:49,886 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:56840 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:51:51,840 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 17:51:53,747 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 17:51:56,002 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 17:51:59,304 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 17:52:00,930 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 17:52:02,957 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 17:52:04,197 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:56911 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56915 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56915 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56917 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56917 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56918 - "GET /api/gaps?mode=active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56915 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56919 - "GET /api/gaps?mode=reference HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56920 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56917 - "GET /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56917 - "GET /api/tasks/active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56917 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56922 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56917 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56917 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56917 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:52:16,522 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:56917 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56917 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56968 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56969 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56970 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56971 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56972 - "GET /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56973 - "GET /api/papers?source=upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56974 - "GET /api/papers?source=testset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56976 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56977 - "GET /api/gaps HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56978 - "GET /api/gaps?mode=active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56979 - "GET /api/gaps?mode=reference HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56980 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56981 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56982 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56983 - "GET /api/settings/budget HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56984 - "GET /api/tasks/active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56985 - "GET /api/papers/59 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56986 - "GET /api/papers/59/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56987 - "GET /api/papers/59/pages/1/highlight?start=0&end=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56999 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57003 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57020 - "POST /api/tasks HTTP/1.1" 409 Conflict
+2026-11-30 17:52:35,663 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57042 - "POST /api/tasks HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:57043 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57077 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57083 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:52:55,969 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57154 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57160 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:53:12,843 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57227 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:53:30,888 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57235 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:53:40,422 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57301 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57309 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:53:58,218 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57368 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57374 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:54:12,361 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 17:54:21,445 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 17:54:29,026 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57436 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57443 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:54:40,718 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57504 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57511 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:55:03,997 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57584 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57591 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57597 - "GET /api/papers?source=upload HTTP/1.1" 200 OK
+2026-11-30 17:55:15,868 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57671 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:55:30,946 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57685 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57721 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57757 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57762 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57794 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:56:09,237 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57819 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57825 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57854 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57881 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57887 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57916 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57939 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57944 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57970 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57991 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57996 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:57:12,571 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58025 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58048 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58057 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58090 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58113 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58118 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:58:00,462 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58148 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58169 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58183 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58210 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58233 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58244 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58270 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:58:47,361 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58298 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58307 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58365 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58395 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58418 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:59:22,212 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58516 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58544 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58550 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58597 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58637 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58642 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 17:59:54,278 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58669 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58692 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58705 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58733 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58759 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58764 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58791 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58819 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58825 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:01:00,147 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58855 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58885 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58891 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58919 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58948 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58953 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:01:42,500 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58985 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59048 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59055 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59084 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59107 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59112 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:02:16,582 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:59141 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59170 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59180 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59236 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59263 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59270 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59302 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59342 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59347 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59377 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:03:24,841 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:59404 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59411 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59442 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59468 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59474 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59513 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59540 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59546 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:04:18,263 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:59590 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59612 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59633 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59660 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59687 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:04:51,471 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:59717 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59753 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59782 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59792 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59818 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59843 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59855 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59894 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59916 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59922 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59961 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:06:06,713 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:59989 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59994 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60026 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60062 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60067 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60094 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60126 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60131 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60157 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:07:10,671 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60181 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60189 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60215 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60263 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60271 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60297 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:07:47,216 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60325 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60331 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60356 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60381 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60386 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60414 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60438 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60444 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:08:39,809 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60473 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60498 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60506 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60535 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:09:10,174 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60561 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60566 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60591 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60620 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60625 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60659 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60693 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60704 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60728 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60752 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60758 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60816 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60854 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60860 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60914 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60939 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60953 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60978 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:11:10,403 WARNING mvp.llm: LLM 网络错误 stage=evidence attempt=0 ReadTimeout: The read operation timed out
+INFO:     127.0.0.1:61004 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61013 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61039 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61069 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61080 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61131 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61162 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61169 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61196 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61226 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61234 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61258 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:12:31,421 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:61284 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61293 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61320 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61353 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61360 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61410 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61437 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61450 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:13:18,596 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:61479 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61502 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61510 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61540 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61567 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61577 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61612 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61636 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61645 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61672 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61697 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61705 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61735 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61759 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61768 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61795 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61817 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61825 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:15:18,859 WARNING mvp.llm: LLM 网络错误 stage=evidence attempt=0 ReadTimeout: The read operation timed out
+INFO:     127.0.0.1:61849 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61874 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61883 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:15:44,484 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:61911 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61941 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61955 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61992 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62013 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62021 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62048 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:16:25,923 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:62078 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62086 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62125 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62173 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62190 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62216 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62238 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:17:14,026 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:62250 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62315 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62324 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62360 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62396 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62408 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62436 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62458 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62485 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62525 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62550 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62560 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62592 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62618 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62630 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62656 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62680 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:19:14,302 WARNING mvp.llm: LLM 网络错误 stage=evidence attempt=0 ReadTimeout: The read operation timed out
+INFO:     127.0.0.1:62690 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62718 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62742 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62750 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62779 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62801 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62811 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62837 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62874 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62934 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:20:21,403 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:62978 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63005 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63016 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63067 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63098 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63109 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63133 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63155 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63170 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63193 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63220 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:21:36,571 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:63233 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63267 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63294 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63303 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63330 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63364 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63376 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63406 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63433 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63446 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63475 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63502 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63514 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63543 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63571 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63588 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63608 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63633 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:23:36,790 WARNING mvp.llm: LLM 网络错误 stage=evidence attempt=0 ReadTimeout: The read operation timed out
+INFO:     127.0.0.1:63648 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63679 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63706 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63721 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63747 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63784 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63812 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63862 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63919 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63951 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64000 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64029 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64042 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:25:00,704 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:64069 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64094 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64106 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64126 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64153 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64164 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64189 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64214 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64225 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:26:03,208 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:64247 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64267 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64280 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:26:19,291 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:64304 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64328 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64339 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64365 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64394 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:26:57,067 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:64405 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64434 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64455 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64466 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:27:18,905 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:64487 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64519 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64531 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64552 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64578 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64588 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64610 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64678 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64690 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64712 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64740 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64752 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64803 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64828 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64840 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64868 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64917 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:29:19,429 WARNING mvp.llm: LLM 网络错误 stage=evidence attempt=0 ReadTimeout: The read operation timed out
+INFO:     127.0.0.1:64947 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64992 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65020 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65038 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65058 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:29:51,211 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:65082 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65115 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65136 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65167 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65185 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:30:23,262 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:65217 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65247 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65286 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65316 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:30:54,267 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:65347 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65368 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65395 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65418 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:31:19,681 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:65437 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65461 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65489 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65512 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65532 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:31:50,356 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49193 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49210 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49233 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49255 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49279 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49301 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49324 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:32:36,595 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49344 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49363 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49386 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49408 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49428 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49456 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:33:19,494 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49489 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49506 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49532 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49557 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49575 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49603 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49624 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49642 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49662 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49679 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49698 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:34:33,276 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49724 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49743 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49760 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49789 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:35:01,756 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49811 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49827 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49849 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49868 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49884 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49909 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49927 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49945 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:35:50,473 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49970 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49988 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50005 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:36:11,677 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:50028 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50045 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50065 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50088 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50110 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50130 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:36:53,169 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:50155 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50175 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50190 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50240 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50266 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50321 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50364 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50383 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50402 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50442 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50470 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50492 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50519 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50542 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50559 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50588 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50611 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50631 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:38:53,325 WARNING mvp.llm: LLM 网络错误 stage=evidence attempt=0 ReadTimeout: The read operation timed out
+INFO:     127.0.0.1:50662 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50685 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50703 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50726 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50745 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50762 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50787 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50811 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:39:45,080 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:50829 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50854 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50874 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50888 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50914 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50929 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50944 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:40:31,249 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:50967 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50988 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51005 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51037 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:40:59,627 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:51069 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51091 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51116 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51135 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51153 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51181 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51204 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51220 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51253 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51272 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51286 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51309 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51324 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51341 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51369 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51392 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51408 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51437 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:42:59,781 WARNING mvp.llm: LLM 网络错误 stage=evidence attempt=0 ReadTimeout: The read operation timed out
+INFO:     127.0.0.1:51454 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51470 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51500 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51521 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51537 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51559 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51579 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51593 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51621 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:44:05,442 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:51650 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51667 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51692 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51712 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51729 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51789 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:44:38,649 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:51855 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51867 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51898 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51918 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51935 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51964 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51984 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52002 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52041 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:45:45,301 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:52061 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52079 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52106 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52129 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52150 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52181 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52204 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52226 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52253 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52273 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52296 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52362 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52378 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:47:12,447 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:52407 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52430 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52447 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52484 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52506 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:47:48,374 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:52527 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52550 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52576 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52591 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52616 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52634 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52648 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52719 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:48:43,377 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:52745 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52761 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52785 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52809 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52825 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52848 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:49:24,786 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:52869 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52883 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52884 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52910 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52934 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52962 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52981 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53017 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:50:14,262 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:53089 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53106 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53149 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53175 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:50:50,086 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:53213 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53236 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53276 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53281 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53281 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53281 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53285 - "GET /api/gaps?mode=reference HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53286 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53281 - "GET /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53284 - "GET /api/gaps?mode=active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53293 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53306 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53345 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53371 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53404 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53426 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:52:08,110 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 18:52:08,155 WARNING mvp.llm: LLM 输出非法 JSON stage=idea attempt=0
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53464 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53282 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53490 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53499 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53499 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53500 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53500 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53502 - "GET /api/gaps?mode=reference HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53503 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53500 - "GET /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53501 - "GET /api/gaps?mode=active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53499 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53499 - "GET /api/tasks/active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53499 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53499 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53499 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53534 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53544 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:52:43,258 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:53575 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:52:53,531 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:53608 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53636 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53680 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+2026-11-30 18:53:21,542 INFO httpx: HTTP Request: POST https://api.siliconflow.cn/v1/messages "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:53732 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53792 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53793 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53794 - "GET /api/gaps?mode=active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53795 - "GET /api/gaps?mode=reference HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53796 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53797 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53822 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53916 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53994 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54058 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54118 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54186 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54190 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54190 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54191 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54191 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54193 - "GET /api/gaps?mode=reference HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54194 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54191 - "GET /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54192 - "GET /api/gaps?mode=active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54190 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54190 - "GET /api/tasks/active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54202 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54190 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54190 - "GET /api/papers/71/pages/1/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54202 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54190 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54190 - "GET /api/papers/71/pages/2/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54202 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54190 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54202 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54190 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54202 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54190 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54202 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54190 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54202 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54254 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54296 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54296 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54297 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54297 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54300 - "GET /api/gaps?mode=reference HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54301 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54297 - "GET /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54299 - "GET /api/gaps?mode=active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54296 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54296 - "GET /api/tasks/active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54310 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54296 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54296 - "GET /api/papers/71/pages/1/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54314 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54310 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54296 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54296 - "GET /api/papers/71/pages/2/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54310 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54296 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54310 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54296 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54310 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54296 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54310 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54296 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54310 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54386 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54402 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54402 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54403 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54403 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54406 - "GET /api/gaps?mode=reference HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54407 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54403 - "GET /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54402 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54405 - "GET /api/gaps?mode=active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54405 - "GET /api/tasks/active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54419 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54405 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54405 - "GET /api/papers/71/pages/1/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54419 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54405 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54405 - "GET /api/papers/71/pages/2/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54419 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54405 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54419 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54405 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54419 - "GET /api/papers/71/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54405 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54419 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54453 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54405 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54419 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54522 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54582 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54582 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54583 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54583 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54585 - "GET /api/gaps?mode=reference HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54586 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54583 - "GET /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54582 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/gaps?mode=active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/tasks/active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54614 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/papers/59/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/papers/59/pages/2/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/papers/59/pages/2/highlight?start=256&end=308 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54614 - "GET /api/papers/59/pages/2/highlight?start=256&end=308 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54640 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/papers/59/pages/4/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/papers/59/pages/4/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/papers/59/pages/4/highlight?start=886&end=931 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54614 - "GET /api/papers/59/pages/4/highlight?start=886&end=931 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/papers/59/pages/5/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/papers/59/pages/5/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/papers/59/pages/5/highlight?start=987&end=1076 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54614 - "GET /api/papers/59/pages/5/highlight?start=987&end=1076 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/papers/59/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/papers/59/pages/1/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/papers/59/pages/1/highlight?start=90&end=158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/papers/59/pages/1/highlight?start=158&end=219 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54614 - "GET /api/papers/59/pages/1/highlight?start=90&end=158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/papers/59/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/papers/59/pages/1/highlight?start=90&end=158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54584 - "GET /api/papers/59/pages/1/highlight?start=158&end=219 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54614 - "GET /api/papers/59/pages/1/highlight?start=158&end=219 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54708 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54708 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54710 - "GET /api/gaps?mode=reference HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54711 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54709 - "GET /api/gaps?mode=active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54708 - "GET /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/tasks/active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54722 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54722 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54724 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/71/pages/1/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54722 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54722 - "GET /api/papers/71/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/1/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/1/highlight?start=90&end=158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/1/highlight?start=158&end=219 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54722 - "GET /api/papers/59/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/1/highlight?start=90&end=158 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/1/highlight?start=158&end=219 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54722 - "GET /api/papers/59/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/2/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/2/highlight?start=256&end=308 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54722 - "GET /api/papers/59/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/4/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/4/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/4/highlight?start=886&end=931 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54722 - "GET /api/papers/59/pages/4/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/5/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/5/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/5/highlight?start=987&end=1076 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54722 - "GET /api/papers/59/pages/5/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/8/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/8/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/8/highlight?start=614&end=673 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54722 - "GET /api/papers/59/pages/8/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/9/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/9/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/9/highlight?start=39&end=94 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54722 - "GET /api/papers/59/pages/9/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/10/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/10/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/10/highlight?start=571&end=642 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/10/highlight?start=500&end=529 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/59/pages/10/highlight?start=643&end=722 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54789 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54722 - "GET /api/papers/59/pages/10/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/70/pages/3/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/70/pages/3/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/70/pages/3/highlight?start=457&end=711 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/63/pages/2/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/63/pages/2/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/63/pages/2/highlight?start=420&end=462 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/63/pages/2/highlight?start=575&end=635 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/61/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/61/pages/1/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/61/pages/1/highlight?start=128&end=207 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/61/pages/1/highlight?start=207&end=278 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/61/pages/1/highlight?start=278&end=326 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/66/pages/4/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/66/pages/4/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/66/pages/4/highlight?start=49&end=129 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/68/pages/1/boxes HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/68/pages/1/image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/68/pages/1/highlight?start=209&end=282 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/68/pages/1/highlight?start=282&end=336 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54707 - "GET /api/papers/68/pages/1/highlight?start=454&end=507 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54836 - "GET /api/papers?source=upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54837 - "GET /api/papers?source=testset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54838 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54839 - "GET /api/gaps?mode=active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54840 - "GET /api/gaps?mode=reference HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54841 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54842 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54844 - "GET /api/tasks/active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54870 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [9351]

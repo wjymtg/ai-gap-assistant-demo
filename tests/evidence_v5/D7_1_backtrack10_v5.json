@@ -1,0 +1,161 @@
+{
+ "samples": [
+  {
+   "id": 297,
+   "paper_id": 71,
+   "page_no": 1,
+   "is_ocr": true,
+   "btnText": "查看原文页并高亮",
+   "readerMeta": "PDF 第 1 页\n共 19 页\n期刊页未识别\nOCR · 页均置信 0.90\n本页证据 3 条\n已高亮 8 处",
+   "hlboxes": 8,
+   "imgLoaded": true,
+   "quoteInDrawer": true,
+   "quoteOnStoredPage": true
+  },
+  {
+   "id": 301,
+   "paper_id": 71,
+   "page_no": 1,
+   "is_ocr": true,
+   "btnText": "查看原文页并高亮",
+   "readerMeta": "PDF 第 1 页\n共 19 页\n期刊页未识别\nOCR · 页均置信 0.90\n本页证据 3 条\n已高亮 8 处",
+   "hlboxes": 8,
+   "imgLoaded": true,
+   "quoteInDrawer": true,
+   "quoteOnStoredPage": true
+  },
+  {
+   "id": 4,
+   "paper_id": 59,
+   "page_no": 1,
+   "is_ocr": false,
+   "btnText": "查看原文页并高亮",
+   "readerMeta": "PDF 第 1 页\n共 47 页\n期刊页 214\n文字层\n本页证据 2 条\n已高亮 6 处",
+   "hlboxes": 6,
+   "imgLoaded": true,
+   "quoteInDrawer": true,
+   "quoteOnStoredPage": true
+  },
+  {
+   "id": 5,
+   "paper_id": 59,
+   "page_no": 1,
+   "is_ocr": false,
+   "btnText": "查看原文页并高亮",
+   "readerMeta": "PDF 第 1 页\n共 47 页\n期刊页 214\n文字层\n本页证据 2 条\n已高亮 6 处",
+   "hlboxes": 6,
+   "imgLoaded": true,
+   "quoteInDrawer": true,
+   "quoteOnStoredPage": true
+  },
+  {
+   "id": 1,
+   "paper_id": 59,
+   "page_no": 2,
+   "is_ocr": false,
+   "btnText": "查看原文页并高亮",
+   "readerMeta": "PDF 第 2 页\n共 47 页\n期刊页 215\n文字层\n本页证据 1 条\n已高亮 3 处",
+   "hlboxes": 3,
+   "imgLoaded": true,
+   "quoteInDrawer": true,
+   "quoteOnStoredPage": true
+  },
+  {
+   "id": 2,
+   "paper_id": 59,
+   "page_no": 4,
+   "is_ocr": false,
+   "btnText": "查看原文页并高亮",
+   "readerMeta": "PDF 第 4 页\n共 47 页\n期刊页 217\n文字层\n本页证据 1 条\n已高亮 2 处",
+   "hlboxes": 2,
+   "imgLoaded": true,
+   "quoteInDrawer": true,
+   "quoteOnStoredPage": true
+  },
+  {
+   "id": 3,
+   "paper_id": 59,
+   "page_no": 5,
+   "is_ocr": false,
+   "btnText": "查看原文页并高亮",
+   "readerMeta": "PDF 第 5 页\n共 47 页\n期刊页 218\n文字层\n本页证据 1 条\n已高亮 3 处",
+   "hlboxes": 3,
+   "imgLoaded": true,
+   "quoteInDrawer": true,
+   "quoteOnStoredPage": true
+  },
+  {
+   "id": 12,
+   "paper_id": 59,
+   "page_no": 8,
+   "is_ocr": false,
+   "btnText": "查看原文页并高亮",
+   "readerMeta": "PDF 第 8 页\n共 47 页\n期刊页 221\n文字层\n本页证据 1 条\n已高亮 2 处",
+   "hlboxes": 2,
+   "imgLoaded": true,
+   "quoteInDrawer": true,
+   "quoteOnStoredPage": true
+  },
+  {
+   "id": 6,
+   "paper_id": 59,
+   "page_no": 9,
+   "is_ocr": false,
+   "btnText": "查看原文页并高亮",
+   "readerMeta": "PDF 第 9 页\n共 47 页\n期刊页 222\n文字层\n本页证据 1 条\n已高亮 17 处",
+   "hlboxes": 17,
+   "imgLoaded": true,
+   "quoteInDrawer": true,
+   "quoteOnStoredPage": true
+  },
+  {
+   "id": 10,
+   "paper_id": 59,
+   "page_no": 10,
+   "is_ocr": false,
+   "btnText": "查看原文页并高亮",
+   "readerMeta": "PDF 第 10 页\n共 47 页\n期刊页 223\n文字层\n本页证据 3 条\n已高亮 7 处",
+   "hlboxes": 7,
+   "imgLoaded": true,
+   "quoteInDrawer": true,
+   "quoteOnStoredPage": true
+  }
+ ],
+ "ideas": [
+  {
+   "id": 10,
+   "gap_id": 10,
+   "meta": "PDF 第 3 页\n共 15 页\n期刊页未识别\n文字层\n本页证据 1 条\n已高亮 25 处",
+   "hl": 25,
+   "btnText": "#drawer button[data-read]"
+  },
+  {
+   "id": 5,
+   "gap_id": 5,
+   "meta": "PDF 第 2 页\n共 15 页\n期刊页 110\n文字层\n本页证据 2 条\n已高亮 6 处",
+   "hl": 6,
+   "btnText": "#drawer button[data-read]"
+  },
+  {
+   "id": 8,
+   "gap_id": 8,
+   "meta": "PDF 第 1 页\n共 30 页\n期刊页 3\n文字层\n本页证据 3 条\n已高亮 8 处",
+   "hl": 8,
+   "btnText": "#drawer button[data-read]"
+  },
+  {
+   "id": 6,
+   "gap_id": 6,
+   "meta": "PDF 第 4 页\n共 35 页\n期刊页 189\n文字层\n本页证据 1 条\n已高亮 3 处",
+   "hl": 3,
+   "btnText": "#drawer button[data-read]"
+  },
+  {
+   "id": 4,
+   "gap_id": 4,
+   "meta": "PDF 第 1 页\n共 15 页\n期刊页 123\n文字层\n本页证据 3 条\n已高亮 7 处",
+   "hl": 7,
+   "btnText": "#drawer button[data-read]"
+  }
+ ]
+}

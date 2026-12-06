@@ -1,0 +1,86 @@
+INFO:     Started server process [64182]
+INFO:     Waiting for application startup.
+2026-11-30 18:16:31,470 INFO mvp.main: AI 缺口挖掘助手启动：mode=test db=/tmp/fake-app-v5/app.db
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8791 (Press CTRL+C to quit)
+INFO:     127.0.0.1:62073 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62075 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62076 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62079 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62080 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62082 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62083 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62084 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62085 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62087 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62089 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62092 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62094 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62099 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62101 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62102 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62105 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62106 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62110 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62113 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62115 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62117 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62118 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62119 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62120 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62122 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62123 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62126 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62128 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62129 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62130 - "POST /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62131 - "POST /api/papers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62132 - "POST /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62135 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+2026-11-30 18:16:47,477 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+2026-11-30 18:16:47,494 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+2026-11-30 18:16:47,512 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+2026-11-30 18:16:47,531 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+2026-11-30 18:16:47,550 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+2026-11-30 18:16:47,564 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+2026-11-30 18:16:47,578 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+2026-11-30 18:16:47,593 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+2026-11-30 18:16:47,608 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+2026-11-30 18:16:47,622 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+2026-11-30 18:16:47,636 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+2026-11-30 18:16:47,671 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+2026-11-30 18:16:47,686 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+2026-11-30 18:16:47,706 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+2026-11-30 18:16:47,713 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+2026-11-30 18:16:47,724 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+2026-11-30 18:16:47,730 INFO httpx: HTTP Request: POST http://127.0.0.1:8795/v1/messages "HTTP/1.0 200 OK"
+INFO:     127.0.0.1:62156 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62158 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62160 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62161 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62163 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62164 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62165 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62168 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62169 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62170 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62172 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62174 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62175 - "GET /api/tasks/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62176 - "GET /api/tasks/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62178 - "GET /api/papers/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62179 - "GET /api/gaps?mode=active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62180 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62185 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62186 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62187 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62188 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62189 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62191 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62192 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62195 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62196 - "GET /api/tasks/20 HTTP/1.1" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [64182]

@@ -1,0 +1,14 @@
+59|text|47
+60|text|24
+61|text|30
+62|text|25
+63|text|15
+64|text|23
+65|text|26
+66|text|35
+67|text|28
+68|text|15
+69|text|15
+70|text|15
+71|ocr|19
+72|ocr|19

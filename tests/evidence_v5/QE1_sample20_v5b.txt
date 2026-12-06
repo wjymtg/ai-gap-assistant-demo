@@ -1,0 +1,21 @@
+total 340 scan 44 sample 20 pass_strict 20 pass_legacy 13 fail []
+304 ocr repro True span==quote True span==box True qInSpan True boxN 2 lcs [40, 15] STRICT True
+340 ocr repro True span==quote False span==box True qInSpan True boxN 3 lcs [23, 53, 18] STRICT True
+298 ocr repro True span==quote True span==box True qInSpan True boxN 5 lcs [21, 24, 24, 26, 15] STRICT True
+319 ocr repro True span==quote False span==box True qInSpan True boxN 3 lcs [22, 43, 27] STRICT True
+318 ocr repro True span==quote True span==box True qInSpan True boxN 3 lcs [45, 42, 42] STRICT True
+316 ocr repro True span==quote False span==box True qInSpan True boxN 3 lcs [6, 43, 42] STRICT True
+300 ocr repro True span==quote False span==box True qInSpan True boxN 3 lcs [35, 44, 16] STRICT True
+306 ocr repro True span==quote False span==box True qInSpan True boxN 3 lcs [5, 42, 29] STRICT True
+334 ocr repro True span==quote False span==box True qInSpan True boxN 2 lcs [18, 19] STRICT True
+297 ocr repro True span==quote False span==box True qInSpan True boxN 3 lcs [9, 38, 6] STRICT True
+106 text repro True span==quote True span==box False qInSpan True boxN 0 lcs [] STRICT True
+51 text repro True span==quote True span==box False qInSpan True boxN 0 lcs [] STRICT True
+121 text repro True span==quote True span==box False qInSpan True boxN 0 lcs [] STRICT True
+176 text repro True span==quote True span==box False qInSpan True boxN 0 lcs [] STRICT True
+196 text repro True span==quote True span==box False qInSpan True boxN 0 lcs [] STRICT True
+138 text repro True span==quote True span==box False qInSpan True boxN 0 lcs [] STRICT True
+36 text repro True span==quote True span==box False qInSpan True boxN 0 lcs [] STRICT True
+263 text repro True span==quote True span==box False qInSpan True boxN 0 lcs [] STRICT True
+295 text repro True span==quote True span==box False qInSpan True boxN 0 lcs [] STRICT True
+16 text repro True span==quote True span==box False qInSpan True boxN 0 lcs [] STRICT True

@@ -1,0 +1,28 @@
+INFO:     Started server process [65766]
+INFO:     Waiting for application startup.
+2026-11-30 18:58:48,302 INFO mvp.main: AI 缺口挖掘助手启动：mode=test db=/tmp/accept-data6/app.db
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8790 (Press CTRL+C to quit)
+INFO:     127.0.0.1:54934 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54957 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54979 - "GET /api/papers?source=upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54980 - "GET /api/papers?source=testset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54981 - "GET /api/evidence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54982 - "GET /api/gaps?mode=active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54983 - "GET /api/gaps?mode=reference HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54984 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54985 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54986 - "GET /api/tasks/active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55019 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55085 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55158 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55238 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55347 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55360 - "GET /api/papers/59 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55362 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55417 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55489 - "GET /api/tasks/2 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [65766]

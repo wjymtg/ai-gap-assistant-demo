@@ -1,0 +1,54 @@
+{
+ "samples": [
+  {
+   "id": 1,
+   "paper_id": 59,
+   "page_no": 2,
+   "meta": "PDF 第 2 页\n共 47 页\n期刊页 215\n文字层\n本页证据 1 条\n已高亮 3 处",
+   "hot_n": 3,
+   "rect_n": 3,
+   "matched": true,
+   "quote_lines": 3
+  },
+  {
+   "id": 2,
+   "paper_id": 59,
+   "page_no": 4,
+   "meta": "PDF 第 4 页\n共 47 页\n期刊页 217\n文字层\n本页证据 1 条\n已高亮 2 处",
+   "hot_n": 2,
+   "rect_n": 2,
+   "matched": true,
+   "quote_lines": 2
+  },
+  {
+   "id": 3,
+   "paper_id": 59,
+   "page_no": 5,
+   "meta": "PDF 第 5 页\n共 47 页\n期刊页 218\n文字层\n本页证据 1 条\n已高亮 3 处",
+   "hot_n": 3,
+   "rect_n": 3,
+   "matched": true,
+   "quote_lines": 3
+  },
+  {
+   "id": 4,
+   "paper_id": 59,
+   "page_no": 1,
+   "meta": "PDF 第 1 页\n共 47 页\n期刊页 214\n文字层\n本页证据 2 条\n已高亮 6 处",
+   "hot_n": 3,
+   "rect_n": 3,
+   "matched": true,
+   "quote_lines": 3
+  },
+  {
+   "id": 5,
+   "paper_id": 59,
+   "page_no": 1,
+   "meta": "PDF 第 1 页\n共 47 页\n期刊页 214\n文字层\n本页证据 2 条\n已高亮 6 处",
+   "hot_n": 3,
+   "rect_n": 3,
+   "matched": true,
+   "quote_lines": 3
+  }
+ ]
+}

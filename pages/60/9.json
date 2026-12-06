@@ -1,1 +1,0 @@
-{"paper_id":60,"page_no":9,"w":851,"h":1146,"text_source":"text","journal_no":null,"journal_conf":0.0,"mean_conf":null,"boxes":[],"evidence":[{"id":55,"char_start":111,"char_end":163,"box_ids":[],"rects":[[0.2,0.2,1.2,0.3],[0.2,0.3,0.5,0.3]]},{"id":56,"char_start":1085,"char_end":1177,"box_ids":[],"rects":[[0.2,1.1,1.2,1.2],[0.3,1.1,1.2,1.2],[0.3,1.2,0.3,1.2]]}]}

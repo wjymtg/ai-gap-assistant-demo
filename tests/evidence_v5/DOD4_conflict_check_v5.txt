@@ -1,0 +1,17 @@
+gap 1 conflict active keys ['claim_a', 'claim_b', 'dimension', 'evidence_a', 'evidence_b', 'same_paper'] same_paper False cross True in_gap True primary=claim_a True
+  evidence_a 239 67 3 repro True span True 研究结果表明，从直接影响看，无论是本地居民还是流动人口，工业机器人应用对制造业部门劳动者工资性收入都
+  evidence_b 205 66 1 repro True span True 研究发现，机器人应用能够带来5.4%的工资增长效应，从经验上验证了中国制造业企业机器人应用的“生产率
+gap 2 conflict active keys ['claim_a', 'claim_b', 'dimension', 'evidence_a', 'evidence_b', 'same_paper'] same_paper False cross True in_gap True primary=claim_a True
+  evidence_a 4 59 1 repro True span True 研究发现，
+生成式人工智能应用显著降低了岗位平均薪资。机制研究表明，现阶段
+其岗位替代效应大于生产率
+  evidence_b 138 63 2 repro True span True 研究发现，大语言模型对招聘总量需求无明显影响，显著增加
+了互补型职业的需求，提高了招聘薪资水平、学历
+gap 12 conflict active keys ['claim_a', 'claim_b', 'dimension', 'evidence_a', 'evidence_b', 'same_paper'] same_paper False cross True in_gap True primary=claim_a True
+  evidence_a 4 59 1 repro True span True 研究发现，
+生成式人工智能应用显著降低了岗位平均薪资。机制研究表明，现阶段
+其岗位替代效应大于生产率
+  evidence_b 146 63 12 repro True span True 此外，大语言模型还显著提高了在线招聘岗位的平均薪资、受教育年限及工作年限要求。
+N11 [(205, 1, '研究发现，机器人应用能够带来5.4%的工资增长效应，从经验上验证了中国制造业企业机器人应用的“生产率效应”大于“替代效应', True)]
+N14 [(235, 3, '本文利用国际机器人联合会公布的行业层面的工业机器人应用数据、中国城镇住户调查（UHS）以及流动人口动态监测调查（CMDS', True), (239, 3, '研究结果表明，从直接影响看，无论是本地居民还是流动人口，工业机器人应用对制造业部门劳动者工资性收入都具有显著负面影响；而', True), (240, 3, '从对工资结构的影响看，工业机器人应用并没有呈现出明显的“教育溢价”，而是会在一定程度上带来“工资极化”，主要表现为对从事', True), (246, 8, '由于本文主要考察机器人应用对劳动者工资性收入的影响，为更准确识别这一问题，本文选取CMDS样本中劳动者当前就业身份为雇员', True), (244, 11, '从第（1）和（3）列可知，对于制造业部门劳动者（Panel A），工业机器人应用对本地居民和流动人口的工资性收入都有显著', True), (245, 13, '上述结果表明，与传统的技能偏向型技术进步不同，工业机器人应用没有表现出明显的“教育溢价”特征。相比低学历劳动者，具有大学', True), (249, 21, '工业机器人应用对非制造业部门（主要是服务业部门）的本地居\n民工资性收入增长有显著的间接挤出效应，但挤入效应不显著；相反，', True), (256, 23, '无论是全样本还是分部门，交互项Exposure_CH×formal的系数都显著为负，相较于非正规部门劳动者，工业机器人应', True), (257, 24, '如表12 Panel A所示，在户籍门槛指数较高的地区，区域工业机器人渗透度每增加1个单位，生产、运输及有关人员的工资性', True), (255, 25, '研究发现，对于制造业部门劳动者，无论是本地居民还是流动人口，工业机器人应用对劳动者工资性收入都有显著负面影响；但对于非制', True), (258, 25, '回归结果显示，在户籍门槛指数较高的地区，Exposure_CH×UI的系数显著为正；而Exposure_CH×EI和Ex', True)]
+both_in_active_conflict True

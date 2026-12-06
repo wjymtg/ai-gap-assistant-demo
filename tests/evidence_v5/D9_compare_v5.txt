@@ -1,0 +1,16 @@
+api.papers: same=True base=14 after=14
+api.testset: same=True base=58 after=58
+api.evidence: same=True base=340 after=340
+api.gaps_active: same=True base=12 after=12
+api.gaps_reference: same=True base=0 after=0
+api.ideas: same=True base=12 after=12
+api.tasks: same=True base=[[2, 'completed', 'idea'], [1, 'completed', 'meta']] after=[[2, 'completed', 'idea'], [1, 'completed', 'meta']]
+api.active_task: same=True base=None after=None
+db.papers: same=True base=72 after=72
+db.pages: same=True base=336 after=336
+db.evidence: same=True base=340 after=340
+db.gaps: same=True base=12 after=12
+db.gap_evidence: same=True base=24 after=24
+db.ideas: same=True base=12 after=12
+db.summaries: same=True base=14 after=14
+ALL_SAME True

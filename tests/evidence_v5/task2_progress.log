@@ -1,0 +1,329 @@
+17:49:50 running ocr 14 / 14 tok= 0 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('running', 12, 14)} running= [(71, 'ocr')] err= None
+17:50:10 running ocr 14 / 14 tok= 0 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('running', 12, 14)} running= [(71, 'ocr')] err= None
+17:50:30 running ocr 14 / 14 tok= 0 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('running', 12, 14)} running= [(71, 'ocr')] err= None
+17:50:50 running ocr 14 / 14 tok= 0 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('running', 13, 14)} running= [(72, 'ocr')] err= None
+17:51:10 running ocr 14 / 14 tok= 0 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('running', 13, 14)} running= [(72, 'ocr')] err= None
+17:51:31 running ocr 14 / 14 tok= 0 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('running', 13, 14)} running= [(72, 'ocr')] err= None
+17:51:51 running topic 14 / 14 tok= 19831 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('running', 7, 14)} running= [(66, 'topic')] err= None
+17:52:11 running summary 14 / 14 tok= 40899 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('running', 0, 14)} running= [(59, 'summary')] err= None
+17:52:31 running summary 14 / 14 tok= 49286 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('running', 1, 14)} running= [(60, 'summary')] err= None
+17:52:51 running summary 14 / 14 tok= 51281 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('running', 2, 14)} running= [(61, 'summary')] err= None
+17:53:11 running summary 14 / 14 tok= 60100 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('running', 3, 14)} running= [(62, 'summary')] err= None
+17:53:31 running summary 14 / 14 tok= 76848 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('running', 5, 14)} running= [(64, 'summary')] err= None
+17:53:51 running summary 14 / 14 tok= 85100 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('running', 6, 14)} running= [(65, 'summary')] err= None
+17:54:11 running summary 14 / 14 tok= 93225 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('running', 7, 14)} running= [(66, 'summary')] err= None
+17:54:31 running summary 14 / 14 tok= 103005 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('running', 10, 14)} running= [(69, 'summary')] err= None
+17:54:51 running summary 14 / 14 tok= 111049 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('running', 11, 14)} running= [(70, 'summary')] err= None
+17:55:11 running summary 14 / 14 tok= 113365 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('running', 12, 14)} running= [(71, 'summary')] err= None
+17:55:31 running evidence 14 / 14 tok= 129558 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+17:55:51 running evidence 14 / 14 tok= 129558 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+17:56:11 running evidence 14 / 14 tok= 134013 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+17:56:32 running evidence 14 / 14 tok= 134013 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+17:56:52 running evidence 14 / 14 tok= 134013 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+17:57:12 running evidence 14 / 14 tok= 134013 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+17:57:32 running evidence 14 / 14 tok= 145098 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+17:57:52 running evidence 14 / 14 tok= 145098 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+17:58:12 running evidence 14 / 14 tok= 150840 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+17:58:32 running evidence 14 / 14 tok= 150840 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+17:58:52 running evidence 14 / 14 tok= 159067 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+17:59:12 running evidence 14 / 14 tok= 159067 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+17:59:32 running evidence 14 / 14 tok= 166606 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+17:59:52 running evidence 14 / 14 tok= 166606 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+18:00:12 running evidence 14 / 14 tok= 170705 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+18:00:32 running evidence 14 / 14 tok= 170705 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+18:00:52 running evidence 14 / 14 tok= 170705 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 0, 14)} running= [(59, 'evidence')] err= None
+18:01:12 running evidence 14 / 14 tok= 176888 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 1, 14)} running= [(60, 'evidence')] err= None
+18:01:33 running evidence 14 / 14 tok= 176888 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 1, 14)} running= [(60, 'evidence')] err= None
+18:01:53 running evidence 14 / 14 tok= 181790 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 1, 14)} running= [(60, 'evidence')] err= None
+18:02:13 running evidence 14 / 14 tok= 181790 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 1, 14)} running= [(60, 'evidence')] err= None
+18:02:33 running evidence 14 / 14 tok= 185507 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 1, 14)} running= [(60, 'evidence')] err= None
+18:02:53 running evidence 14 / 14 tok= 185507 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 1, 14)} running= [(60, 'evidence')] err= None
+18:03:13 running evidence 14 / 14 tok= 185507 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 1, 14)} running= [(60, 'evidence')] err= None
+18:03:33 running evidence 14 / 14 tok= 197535 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 1, 14)} running= [(60, 'evidence')] err= None
+18:03:53 running evidence 14 / 14 tok= 197535 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 1, 14)} running= [(60, 'evidence')] err= None
+18:04:13 running evidence 14 / 14 tok= 197535 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 1, 14)} running= [(60, 'evidence')] err= None
+18:04:33 running evidence 14 / 14 tok= 206676 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 2, 14)} running= [(61, 'evidence')] err= None
+18:04:53 running evidence 14 / 14 tok= 216015 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 2, 14)} running= [(61, 'evidence')] err= None
+18:05:13 running evidence 14 / 14 tok= 216015 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 2, 14)} running= [(61, 'evidence')] err= None
+18:05:33 running evidence 14 / 14 tok= 216015 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 2, 14)} running= [(61, 'evidence')] err= None
+18:05:53 running evidence 14 / 14 tok= 216015 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 2, 14)} running= [(61, 'evidence')] err= None
+18:06:13 running evidence 14 / 14 tok= 228175 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 2, 14)} running= [(61, 'evidence')] err= None
+18:06:33 running evidence 14 / 14 tok= 228175 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 2, 14)} running= [(61, 'evidence')] err= None
+18:06:53 running evidence 14 / 14 tok= 228175 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 2, 14)} running= [(61, 'evidence')] err= None
+18:07:13 running evidence 14 / 14 tok= 239052 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 2, 14)} running= [(61, 'evidence')] err= None
+18:07:34 running evidence 14 / 14 tok= 239052 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 2, 14)} running= [(61, 'evidence')] err= None
+18:07:54 running evidence 14 / 14 tok= 247710 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 2, 14)} running= [(61, 'evidence')] err= None
+18:08:14 running evidence 14 / 14 tok= 247710 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 2, 14)} running= [(61, 'evidence')] err= None
+18:08:34 running evidence 14 / 14 tok= 247710 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 2, 14)} running= [(61, 'evidence')] err= None
+18:08:54 running evidence 14 / 14 tok= 255751 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:09:14 running evidence 14 / 14 tok= 259668 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:09:34 running evidence 14 / 14 tok= 259668 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:09:54 running evidence 14 / 14 tok= 259668 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:10:14 running evidence 14 / 14 tok= 259668 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:10:35 running evidence 14 / 14 tok= 259668 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:10:55 running evidence 14 / 14 tok= 259668 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:11:15 running evidence 14 / 14 tok= 259668 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:11:35 running evidence 14 / 14 tok= 259668 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:11:55 running evidence 14 / 14 tok= 259668 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:12:15 running evidence 14 / 14 tok= 259668 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:12:35 running evidence 14 / 14 tok= 272926 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:12:55 running evidence 14 / 14 tok= 272926 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:13:15 running evidence 14 / 14 tok= 272926 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:13:35 running evidence 14 / 14 tok= 282800 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:13:55 running evidence 14 / 14 tok= 282800 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:14:15 running evidence 14 / 14 tok= 282800 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:14:35 running evidence 14 / 14 tok= 282800 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:14:55 running evidence 14 / 14 tok= 282800 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:15:16 running evidence 14 / 14 tok= 282800 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:15:36 running evidence 14 / 14 tok= 282800 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 3, 14)} running= [(62, 'evidence')] err= None
+18:15:56 running evidence 14 / 14 tok= 284611 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 4, 14)} running= [(63, 'evidence')] err= None
+18:16:16 running evidence 14 / 14 tok= 284611 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 4, 14)} running= [(63, 'evidence')] err= None
+18:16:36 running evidence 14 / 14 tok= 289984 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 4, 14)} running= [(63, 'evidence')] err= None
+18:16:56 running evidence 14 / 14 tok= 289984 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 4, 14)} running= [(63, 'evidence')] err= None
+18:17:16 running evidence 14 / 14 tok= 296081 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:17:36 running evidence 14 / 14 tok= 296081 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:17:56 running evidence 14 / 14 tok= 296081 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:18:16 running evidence 14 / 14 tok= 296081 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:18:36 running evidence 14 / 14 tok= 296081 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:18:56 running evidence 14 / 14 tok= 296081 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:19:16 running evidence 14 / 14 tok= 296081 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:19:36 running evidence 14 / 14 tok= 296081 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:19:57 running evidence 14 / 14 tok= 296081 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:20:17 running evidence 14 / 14 tok= 296081 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:20:37 running evidence 14 / 14 tok= 306360 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:20:57 running evidence 14 / 14 tok= 306360 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:21:17 running evidence 14 / 14 tok= 306360 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:21:37 running evidence 14 / 14 tok= 319348 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:21:57 running evidence 14 / 14 tok= 319348 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:22:17 running evidence 14 / 14 tok= 319348 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:22:37 running evidence 14 / 14 tok= 319348 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:22:57 running evidence 14 / 14 tok= 319348 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:23:17 running evidence 14 / 14 tok= 319348 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:23:37 running evidence 14 / 14 tok= 319348 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:23:57 running evidence 14 / 14 tok= 319348 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:24:18 running evidence 14 / 14 tok= 319348 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:24:38 running evidence 14 / 14 tok= 319348 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:24:58 running evidence 14 / 14 tok= 319348 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:25:18 running evidence 14 / 14 tok= 332369 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:25:38 running evidence 14 / 14 tok= 332369 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:25:58 running evidence 14 / 14 tok= 332369 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 5, 14)} running= [(64, 'evidence')] err= None
+18:26:18 running evidence 14 / 14 tok= 341789 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 6, 14)} running= [(65, 'evidence')] err= None
+18:26:38 running evidence 14 / 14 tok= 343956 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 6, 14)} running= [(65, 'evidence')] err= None
+18:26:58 running evidence 14 / 14 tok= 354136 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 6, 14)} running= [(65, 'evidence')] err= None
+18:27:18 running evidence 14 / 14 tok= 354136 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 6, 14)} running= [(65, 'evidence')] err= None
+18:27:38 running evidence 14 / 14 tok= 357511 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 6, 14)} running= [(65, 'evidence')] err= None
+18:27:58 running evidence 14 / 14 tok= 357511 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 6, 14)} running= [(65, 'evidence')] err= None
+18:28:18 running evidence 14 / 14 tok= 357511 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 6, 14)} running= [(65, 'evidence')] err= None
+18:28:38 running evidence 14 / 14 tok= 357511 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 6, 14)} running= [(65, 'evidence')] err= None
+18:28:58 running evidence 14 / 14 tok= 357511 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 6, 14)} running= [(65, 'evidence')] err= None
+18:29:21 running evidence 14 / 14 tok= 357511 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 6, 14)} running= [(65, 'evidence')] err= None
+18:29:41 running evidence 14 / 14 tok= 357511 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 6, 14)} running= [(65, 'evidence')] err= None
+18:30:01 running evidence 14 / 14 tok= 360203 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 7, 14)} running= [(66, 'evidence')] err= None
+18:30:21 running evidence 14 / 14 tok= 360203 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 7, 14)} running= [(66, 'evidence')] err= None
+18:30:41 running evidence 14 / 14 tok= 364334 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 7, 14)} running= [(66, 'evidence')] err= None
+18:31:01 running evidence 14 / 14 tok= 368516 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 7, 14)} running= [(66, 'evidence')] err= None
+18:31:22 running evidence 14 / 14 tok= 375779 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 7, 14)} running= [(66, 'evidence')] err= None
+18:31:42 running evidence 14 / 14 tok= 375779 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 7, 14)} running= [(66, 'evidence')] err= None
+18:32:02 running evidence 14 / 14 tok= 382682 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 7, 14)} running= [(66, 'evidence')] err= None
+18:32:22 running evidence 14 / 14 tok= 382682 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 7, 14)} running= [(66, 'evidence')] err= None
+18:32:42 running evidence 14 / 14 tok= 389477 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 8, 14)} running= [(67, 'evidence')] err= None
+18:33:02 running evidence 14 / 14 tok= 389477 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 8, 14)} running= [(67, 'evidence')] err= None
+18:33:22 running evidence 14 / 14 tok= 395002 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 8, 14)} running= [(67, 'evidence')] err= None
+18:33:42 running evidence 14 / 14 tok= 395002 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 8, 14)} running= [(67, 'evidence')] err= None
+18:34:02 running evidence 14 / 14 tok= 395002 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 8, 14)} running= [(67, 'evidence')] err= None
+18:34:22 running evidence 14 / 14 tok= 395002 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 8, 14)} running= [(67, 'evidence')] err= None
+18:34:42 running evidence 14 / 14 tok= 408076 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 8, 14)} running= [(67, 'evidence')] err= None
+18:35:02 running evidence 14 / 14 tok= 418591 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 8, 14)} running= [(67, 'evidence')] err= None
+18:35:22 running evidence 14 / 14 tok= 418591 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 8, 14)} running= [(67, 'evidence')] err= None
+18:35:43 running evidence 14 / 14 tok= 418591 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 8, 14)} running= [(67, 'evidence')] err= None
+18:36:03 running evidence 14 / 14 tok= 428165 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 9, 14)} running= [(68, 'evidence')] err= None
+18:36:23 running evidence 14 / 14 tok= 431335 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 9, 14)} running= [(68, 'evidence')] err= None
+18:36:43 running evidence 14 / 14 tok= 431335 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 9, 14)} running= [(68, 'evidence')] err= None
+18:37:03 running evidence 14 / 14 tok= 442935 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 10, 14)} running= [(69, 'evidence')] err= None
+18:37:23 running evidence 14 / 14 tok= 442935 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 10, 14)} running= [(69, 'evidence')] err= None
+18:37:43 running evidence 14 / 14 tok= 442935 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 10, 14)} running= [(69, 'evidence')] err= None
+18:38:03 running evidence 14 / 14 tok= 442935 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 10, 14)} running= [(69, 'evidence')] err= None
+18:38:23 running evidence 14 / 14 tok= 442935 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 10, 14)} running= [(69, 'evidence')] err= None
+18:38:43 running evidence 14 / 14 tok= 442935 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 10, 14)} running= [(69, 'evidence')] err= None
+18:39:04 running evidence 14 / 14 tok= 442935 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 10, 14)} running= [(69, 'evidence')] err= None
+18:39:24 running evidence 14 / 14 tok= 442935 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 10, 14)} running= [(69, 'evidence')] err= None
+18:39:44 running evidence 14 / 14 tok= 442935 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 10, 14)} running= [(69, 'evidence')] err= None
+18:40:04 running evidence 14 / 14 tok= 454859 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 10, 14)} running= [(69, 'evidence')] err= None
+18:40:24 running evidence 14 / 14 tok= 454859 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 10, 14)} running= [(69, 'evidence')] err= None
+18:40:44 running evidence 14 / 14 tok= 466683 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 11, 14)} running= [(70, 'evidence')] err= None
+18:41:04 running evidence 14 / 14 tok= 470108 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 11, 14)} running= [(70, 'evidence')] err= None
+18:41:24 running evidence 14 / 14 tok= 470108 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 11, 14)} running= [(70, 'evidence')] err= None
+18:41:44 running evidence 14 / 14 tok= 470108 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 11, 14)} running= [(70, 'evidence')] err= None
+18:42:04 running evidence 14 / 14 tok= 470108 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 11, 14)} running= [(70, 'evidence')] err= None
+18:42:24 running evidence 14 / 14 tok= 470108 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 11, 14)} running= [(70, 'evidence')] err= None
+18:42:44 running evidence 14 / 14 tok= 470108 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 11, 14)} running= [(70, 'evidence')] err= None
+18:43:04 running evidence 14 / 14 tok= 470108 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 11, 14)} running= [(70, 'evidence')] err= None
+18:43:25 running evidence 14 / 14 tok= 470108 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 11, 14)} running= [(70, 'evidence')] err= None
+18:43:45 running evidence 14 / 14 tok= 470108 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 11, 14)} running= [(70, 'evidence')] err= None
+18:44:05 running evidence 14 / 14 tok= 470108 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 11, 14)} running= [(70, 'evidence')] err= None
+18:44:25 running evidence 14 / 14 tok= 477105 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 12, 14)} running= [(71, 'evidence')] err= None
+18:44:45 running evidence 14 / 14 tok= 481405 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 12, 14)} running= [(71, 'evidence')] err= None
+18:45:05 running evidence 14 / 14 tok= 481405 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 12, 14)} running= [(71, 'evidence')] err= None
+18:45:25 running evidence 14 / 14 tok= 481405 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 12, 14)} running= [(71, 'evidence')] err= None
+18:45:46 running evidence 14 / 14 tok= 494003 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 12, 14)} running= [(71, 'evidence')] err= None
+18:46:06 running evidence 14 / 14 tok= 494003 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 12, 14)} running= [(71, 'evidence')] err= None
+18:46:26 running evidence 14 / 14 tok= 494003 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 12, 14)} running= [(71, 'evidence')] err= None
+18:46:46 running evidence 14 / 14 tok= 494003 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 12, 14)} running= [(71, 'evidence')] err= None
+18:47:06 running evidence 14 / 14 tok= 494003 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 12, 14)} running= [(71, 'evidence')] err= None
+18:47:26 running evidence 14 / 14 tok= 505633 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 13, 14)} running= [(72, 'evidence')] err= None
+18:47:46 running evidence 14 / 14 tok= 505633 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 13, 14)} running= [(72, 'evidence')] err= None
+18:48:06 running evidence 14 / 14 tok= 514563 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 13, 14)} running= [(72, 'evidence')] err= None
+18:48:27 running evidence 14 / 14 tok= 514563 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 13, 14)} running= [(72, 'evidence')] err= None
+18:48:47 running evidence 14 / 14 tok= 520006 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 13, 14)} running= [(72, 'evidence')] err= None
+18:49:07 running evidence 14 / 14 tok= 520006 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('running', 13, 14)} running= [(72, 'evidence')] err= None
+18:49:27 running gap 14 / 14 tok= 524915 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('running', 0, 1)} running= [] err= None
+18:49:47 running gap 14 / 14 tok= 524915 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('running', 0, 1)} running= [] err= None
+18:50:07 running gap 14 / 14 tok= 524915 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('running', 0, 1)} running= [] err= None
+18:50:27 running gap 14 / 14 tok= 543092 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('running', 0, 1)} running= [] err= None
+18:50:47 running gap 14 / 14 tok= 543092 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('running', 0, 1)} running= [] err= None
+18:51:07 running idea 14 / 14 tok= 552071 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('running', 0, 1)} running= [] err= None
+18:51:27 running idea 14 / 14 tok= 552071 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('running', 0, 1)} running= [] err= None
+18:51:47 running idea 14 / 14 tok= 552071 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('running', 0, 1)} running= [] err= None
+18:52:07 running idea 14 / 14 tok= 552071 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('running', 0, 1)} running= [] err= None
+18:52:27 running idea 14 / 14 tok= 562660 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('running', 0, 1)} running= [] err= None
+18:52:48 running idea 14 / 14 tok= 568695 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('running', 0, 1)} running= [] err= None
+18:53:08 running idea 14 / 14 tok= 570079 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('running', 0, 1)} running= [] err= None
+18:53:28 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:53:28
+18:53:48 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:53:48
+18:54:08 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:54:08
+18:54:28 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:54:28
+18:54:48 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:54:48
+18:55:08 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:55:08
+18:55:29 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:55:29
+18:55:49 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:55:49
+18:56:09 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:56:09
+18:56:29 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:56:29
+18:56:49 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:56:49
+18:57:09 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:57:09
+18:57:29 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:57:29
+18:57:49 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:57:49
+18:58:09 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:58:09
+18:58:29 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:58:29
+18:58:49 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:58:49
+18:59:09 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:59:09
+18:59:29 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:59:29
+18:59:49 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 18:59:49
+19:00:10 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 19:00:10
+19:00:30 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 19:00:30
+19:00:50 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 19:00:50
+19:01:10 completed idea 14 / 14 tok= 572441 {'meta': ('done', 14, 14), 'parse': ('done', 14, 14), 'ocr': ('done', 14, 14), 'topic': ('done', 14, 14), 'summary': ('done', 14, 14), 'evidence': ('done', 14, 14), 'gap': ('done', 1, 1), 'idea': ('done', 1, 1)} running= [] err= None
+TERMINAL completed 19:01:10
+19:01:30 poll-error
+19:01:50 poll-error
+19:02:10 poll-error
+19:02:30 poll-error
+19:02:50 poll-error
+19:03:10 poll-error
+19:03:30 poll-error
+19:03:51 poll-error
+19:04:11 poll-error
+19:04:31 poll-error
+19:04:51 poll-error
+19:05:11 poll-error
+19:05:31 poll-error
+19:05:51 poll-error
+19:06:11 poll-error
+19:06:31 poll-error
+19:06:52 poll-error
+19:07:12 poll-error
+19:07:32 poll-error
+19:07:53 poll-error
+19:08:13 poll-error
+19:08:33 poll-error
+19:08:53 poll-error
+19:09:13 poll-error
+19:09:33 poll-error
+19:09:53 poll-error
+19:10:13 poll-error
+19:10:33 poll-error
+19:10:53 poll-error
+19:11:13 poll-error
+19:11:34 poll-error
+19:11:54 poll-error
+19:12:14 poll-error
+19:12:34 poll-error
+19:12:54 poll-error
+19:13:14 poll-error
+19:13:34 poll-error
+19:13:54 poll-error
+19:14:14 poll-error
+19:14:34 poll-error
+19:14:54 poll-error
+19:15:15 poll-error
+19:15:35 poll-error
+19:15:55 poll-error
+19:16:15 poll-error
+19:16:35 poll-error
+19:16:56 poll-error
+19:17:16 poll-error
+19:17:36 poll-error
+19:17:56 poll-error
+19:18:16 poll-error
+19:18:36 poll-error
+19:18:56 poll-error
+19:19:16 poll-error
+19:19:36 poll-error
+19:19:56 poll-error
+19:20:17 poll-error
+19:20:37 poll-error
+19:20:57 poll-error
+19:21:17 poll-error
+19:21:37 poll-error
+19:21:57 poll-error
+19:22:17 poll-error
+19:22:37 poll-error
+19:22:57 poll-error
+19:23:17 poll-error
+19:23:37 poll-error
+19:23:57 poll-error
+19:24:18 poll-error
+19:24:38 poll-error
+19:24:58 poll-error
+19:25:18 poll-error
+19:25:38 poll-error
+19:25:58 poll-error
+19:26:18 poll-error
+19:26:38 poll-error
+19:26:59 poll-error
+19:27:19 poll-error
+19:27:39 poll-error
+19:27:59 poll-error
+19:28:19 poll-error
+19:28:39 poll-error
+19:28:59 poll-error
+19:29:19 poll-error
+19:29:39 poll-error
+19:29:59 poll-error
+19:30:19 poll-error
+19:30:39 poll-error
+19:30:59 poll-error
+19:31:20 poll-error
+19:31:40 poll-error
