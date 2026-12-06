@@ -430,14 +430,22 @@
 
     async runTask(id, papers) {
       const task = this.state.tasks.find((x) => x.id === id);
+      const finishCancel = async () => {
+        task.state = "cancelled";
+        task.updated_at = now(); task.current_paper = null;
+        if (this.state.currentTask === id) this.state.currentTask = null;
+        await this.persist();
+      };
       const setStage = async (stage, done = 0) => {
+        if (task.cancel_requested) { await finishCancel(); return false; }
         task.stage = stage; task.done = done; task.state = "running";
         task.percent = Math.round((["parse", "topic", "summary", "evidence", "gap", "idea"].indexOf(stage) * 100) / 6);
         task.updated_at = now(); await this.persist();
+        return true;
       };
       try {
         // 解析
-        await setStage("parse");
+        if (!(await setStage("parse"))) return;
         for (let i = 0; i < papers.length; i++) {
           const p = papers[i];
           if (task.cancel_requested) return;
@@ -459,7 +467,7 @@
             const code = e?.code === "over_limit" ? "over_limit"
               : e?.name === "PasswordException" ? "encrypted" : "invalid_file";
             p.parse_status = "failed";
-            p.failures = [{ failure_code: code, message_zh: code === "encrypted" ? "PDF 已加密，需解密后重传" : e.message }];
+            p.failures = [{ failure_code: code, message_zh: code === "encrypted" ? "PDF 已加密，需解密后重传" : code === "over_limit" ? "超过 300 页（over_limit）" : "PDF 文件损坏或无法解析（invalid_file）" }];
           }
           task.done = i + 1; task.updated_at = now(); await this.persist();
         }
@@ -472,30 +480,32 @@
         }
 
         // 主题 + 摘要
-        await setStage("topic");
+        if (!(await setStage("topic"))) return;
         for (let i = 0; i < okPapers.length; i++) {
           if (task.cancel_requested) return;
           const p = okPapers[i]; task.current_paper = { id: p.id, title: p.title };
           const text = this.paperText(p.id, 8000);
           try {
             const obj = await llmJson({ ...topicPrompt(p.title, text), maxTokens: 400 });
+            if (task.cancel_requested) return;
             p.topics = (Array.isArray(obj.topics) ? obj.topics : []).map((x) => String(x).slice(0, 30)).filter(Boolean).slice(0, 3);
           } catch (e) { if (isFatalLLM(e)) throw e; p.topics = []; task.warnings.push(`主题失败：${p.title}（${e.message}）`); }
           task.done = i + 1; await this.persist();
         }
-        await setStage("summary");
+        if (!(await setStage("summary"))) return;
         for (let i = 0; i < okPapers.length; i++) {
           if (task.cancel_requested) return;
           const p = okPapers[i]; task.current_paper = { id: p.id, title: p.title };
           try {
             const obj = await llmJson({ ...summaryPrompt(p.title, this.paperText(p.id, 12000)), maxTokens: 1600 });
+            if (task.cancel_requested) return;
             p.summary = obj;
           } catch (e) { if (isFatalLLM(e)) throw e; p.summary = null; task.warnings.push(`摘要失败：${p.title}（${e.message}）`); }
           task.done = i + 1; await this.persist();
         }
 
         // 证据
-        await setStage("evidence");
+        if (!(await setStage("evidence"))) return;
         for (let i = 0; i < okPapers.length; i++) {
           if (task.cancel_requested) return;
           const p = okPapers[i]; task.current_paper = { id: p.id, title: p.title };
@@ -506,7 +516,7 @@
 
         // 缺口
         if (task.cancel_requested) return;
-        await setStage("gap");
+        if (!(await setStage("gap"))) return;
         const evs = this.state.evidence;
         if (evs.length >= 4 && new Set(evs.map((e) => e.paper_id)).size >= 2) {
           await this.buildGaps(okPapers, evs, task);
@@ -514,7 +524,7 @@
 
         // 选题
         if (task.cancel_requested) return;
-        await setStage("idea");
+        if (!(await setStage("idea"))) return;
         await this.buildIdeas(task);
         if (task.cancel_requested) return;
 
@@ -527,6 +537,8 @@
         task.error_code = /密钥|权限|余额|HTTP 40[13]|auth/i.test(String(e.message || e)) ? "auth_error" : (e && e.code) || "internal_error";
         task.note = e.message; task.updated_at = now();
         this.state.currentTask = null; await this.persist();
+      } finally {
+        if (task.cancel_requested) await finishCancel();
       }
     },
 
@@ -545,16 +557,21 @@
       const pages = this.state.pages.filter((x) => x.paper_id === p.id).sort((a, b) => a.page_no - b.page_no);
       const chunkSize = 8, overlap = 1;
       const prev = this.state.evidence.filter((e) => e.paper_id === p.id);
+      const restorePrev = () => {
+        this.state.evidence = this.state.evidence.filter((e) => e.paper_id !== p.id).concat(prev);
+        p.evidence_count = prev.length;
+      };
       this.state.evidence = this.state.evidence.filter((e) => e.paper_id !== p.id);
       for (let i = 0; i < pages.length; i += chunkSize - overlap) {
-        if (task.cancel_requested) return;
+        if (task.cancel_requested) { restorePrev(); return; }
         const chunk = pages.slice(i, i + chunkSize);
         if (!chunk.length) break;
         const text = chunk.map((pg) => `【第${pg.page_no}页】\n${pg.text.slice(0, 4000)}`).join("\n\n");
         const pageNos = chunk.map((pg) => pg.page_no).join("、");
         let obj;
         try { obj = await llmJson({ ...promptsFor(p.title, text, pageNos), maxTokens: 2400 }); }
-        catch (e) { if (isFatalLLM(e)) throw e; task.warnings.push(`证据失败：${p.title} 第${pageNos}页（${e.message}）`); break; }
+        catch (e) { if (isFatalLLM(e)) { restorePrev(); throw e; } task.warnings.push(`证据失败：${p.title} 第${pageNos}页（${e.message}）`); break; }
+        if (task.cancel_requested) { restorePrev(); return; }
         const items = Array.isArray(obj.evidence) ? obj.evidence : [];
         for (const raw of items) {
           if (task.cancel_requested) break;
@@ -592,11 +609,13 @@
       let obj;
       try { obj = await llmJson({ ...gapPrompt(summaryLines, evs), maxTokens: 2400 }); }
       catch (e) { if (isFatalLLM(e)) throw e; task.warnings.push(`缺口失败：${e.message}`); return; }
+      if (task.cancel_requested) return;
       let raws = Array.isArray(obj.gaps) ? obj.gaps.slice() : [];
       const cp = conflictPrompt(evs);
       if (cp) {
         try {
           const co = await llmJson({ ...cp, maxTokens: 1600 });
+          if (task.cancel_requested) return;
           for (const c of (co.conflicts || [])) {
             const a = Number(c.evidence_a), b = Number(c.evidence_b);
             raws.push({ topic: String(c.topic || "").slice(0, 30), gtype: "conflict", statement: c.statement,
@@ -626,6 +645,7 @@
         if (!formal) continue;
         prepared.push({ ...g, ids, conflict, formal });
       }
+      if (task.cancel_requested) return;
       // 去重证据对
       const seen = new Set();
       this.state.gaps = [];
@@ -646,11 +666,12 @@
 
     async buildIdeas(task) {
       const gaps = this.state.gaps;
+      const prevIdeas = this.state.ideas;
       this.state.ideas = [];
       if (!gaps.length) return;
       // 逐缺口生成选题：单次大调用易超时且一处失败会丢掉全部选题
       for (const g of gaps) {
-        if (task.cancel_requested) return;
+        if (task.cancel_requested) { this.state.ideas = prevIdeas; await this.persist(); return; }
         const evsByGap = new Map([[g.id, g.evidence || []]]);
         let obj;
         try { obj = await llmJson({ ...ideaPrompt([g], evsByGap), maxTokens: 1200 }); }
@@ -659,6 +680,7 @@
           task.warnings.push(`选题失败：${g.topic}（${e.message}）`);
           continue;
         }
+        if (task.cancel_requested) { this.state.ideas = prevIdeas; await this.persist(); return; }
         const ideas = (obj.ideas || []).filter((x) => Number(x.gap_id) === g.id);
         const raw = ideas[0] || (obj.ideas || [])[0];
         if (!raw) { task.warnings.push(`选题失败：${g.topic}（模型未返回该缺口）`); continue; }

@@ -77,7 +77,8 @@ function renderPapers() {
         <div class="tags">${topics}</div>${fail}
       </div></div>`;
   }).join("");
-  $$("[data-chk]", list).forEach((cb) => cb.onchange = (e) => { const id = +e.target.dataset.chk; e.target.checked ? S.selected.add(id) : S.selected.delete(id); renderPapers(); });
+  $$("[data-chk]", list).forEach((cb) => cb.onchange = (e) => { const id = +e.target.dataset.chk; e.target.checked ? S.selected.add(id) : S.selected.delete(id); renderPapers(); renderMain(); });
+  $$(".paper", list).forEach((el) => el.onclick = (e) => { if (e.target.matches("input[type=checkbox]")) return; openPaper(+el.dataset.pid); });
 }
 
 function openPaper(id) {
@@ -95,6 +96,10 @@ function openPaper(id) {
 
 /* ---------------- 结果 ---------------- */
 function inSearch(t) { return !S.search || String(t || "").toLowerCase().includes(S.search); }
+function onlySel() { return !!($("#onlySel") && $("#onlySel").checked) && S.selected.size > 0; }
+function evVisible(e) { return !onlySel() || S.selected.has(e.paper_id); }
+function gapVisible(g) { return !onlySel() || ((g.evidence || []).length && (g.evidence || []).every((e) => S.selected.has(e.paper_id))); }
+function ideaVisible(i) { const g = S.gaps.find((x) => x.id === i.gap_id); return !onlySel() || (!!g && gapVisible(g)); }
 function renderMain() {
   const body = $("#mainBody");
   $("#searchBox").value = S.search;
@@ -103,9 +108,10 @@ function renderMain() {
   return renderIdeas(body);
 }
 function renderEvidence(body) {
-  const list = S.evidence.filter((e) => inSearch(e.quote + e.dim + (e.paper_title || "")));
+  const list = S.evidence.filter((e) => evVisible(e) && inSearch(e.quote + e.dim + (e.paper_title || "")));
   if (!S.evidence.length) { body.innerHTML = `<div class="empty-hint" style="margin-top:50px">还没有证据。<br>勾选文献并点「分析所选」。</div>`; return; }
-  body.innerHTML = `<div class="src" style="margin-bottom:8px">共 ${S.evidence.length} 条证据；点「查看原文」直接打开对应页并高亮。</div>` +
+  const selNote = onlySel() ? `；已按左侧勾选筛选，显示 ${list.length} 条` : "";
+  body.innerHTML = `<div class="src" style="margin-bottom:8px">共 ${S.evidence.length} 条证据${selNote}；点「查看原文」直接打开对应页并高亮。</div>` +
     list.slice(0, 300).map((e) => `<div class="ev-row" data-ev="${e.id}">
       <div class="txt"><div class="row"><span class="dim">${esc(e.dim)}</span></div>
       <div class="quote">${esc(e.quote)}</div>
@@ -124,8 +130,8 @@ function openEvidence(id) {
 }
 function renderGaps(body) {
   if (!S.gaps.length) { body.innerHTML = `<div class="empty-hint" style="margin-top:50px">还没有缺口。<br>分析完成且证据 ≥4 条、跨 ≥2 篇时才会归纳。</div>`; return; }
-  const groups = ["conflict", "uncovered", "boundary"].map((t) => [t, S.gaps.filter((g) => g.gtype === t && inSearch(g.topic + g.statement))]);
-  body.innerHTML = `<div class="src" style="margin-bottom:8px">共 ${S.gaps.length} 条正式缺口（门槛：≥2 条证据且跨文献或跨页）</div>` +
+  const groups = ["conflict", "uncovered", "boundary"].map((t) => [t, S.gaps.filter((g) => g.gtype === t && gapVisible(g) && inSearch(g.topic + g.statement))]);
+  body.innerHTML = `<div class="src" style="margin-bottom:8px">共 ${S.gaps.length} 条正式缺口（门槛：≥2 条证据且跨文献或跨页）${onlySel() ? "；已按左侧勾选筛选（缺口证据链须全部来自选中文献）" : ""}</div>` +
     groups.filter(([, a]) => a.length).map(([t, arr]) => `<div class="group-title"><span class="gtype">${GTYPE_CN[t]}</span>${arr.length}</div>` +
       arr.map((g) => `<div class="card click" data-gap="${g.id}"><div class="row"><span class="gtype">${GTYPE_CN[g.gtype]}${g.conflict && g.conflict.same_paper === false ? " · 跨文献" : ""}</span><b>${esc(g.topic)}</b><div class="spacer"></div><span class="src">证据 ${(g.evidence || []).length} 条</span></div>
       <div style="margin-top:6px">${esc(g.statement)}</div></div>`).join("")).join("");
@@ -147,7 +153,7 @@ function openGap(id) {
 function renderIdeas(body) {
   if (!S.ideas.length) { body.innerHTML = `<div class="empty-hint" style="margin-top:50px">还没有选题。<br>每条正式缺口会生成一条六字段选题。</div>`; return; }
   body.innerHTML = `<div class="src" style="margin-bottom:8px">活动选题 ${S.ideas.length} 个</div>` +
-    S.ideas.filter((i) => inSearch(i.question + i.gap_topic)).map((i) => `<div class="card click" data-idea="${i.id}">
+    S.ideas.filter((i) => ideaVisible(i) && inSearch(i.question + i.gap_topic)).map((i) => `<div class="card click" data-idea="${i.id}">
       <div class="row"><span class="badge ok">选题</span><span class="dim">${esc(i.gap_topic)}</span><div class="spacer"></div><span class="src">证据 ${(i.evidence || []).length} 条</span></div>
       <div style="margin-top:6px;font-weight:600">${esc(i.question)}</div><div class="src" style="margin-top:4px">${esc(i.hypothesis.slice(0, 90))}…</div></div>`).join("");
   $$("[data-idea]", body).forEach((el) => el.onclick = () => openIdea(+el.dataset.idea));
@@ -288,8 +294,9 @@ async function init() {
     indexedDB.deleteDatabase("ai-gap-byok"); pdfDocCache = new Map();
     S.selected.clear(); setTimeout(() => location.reload(), 300);
   };
-  $("#btnSelectAll").onclick = () => { visiblePapers().forEach((p) => S.selected.add(p.id)); renderPapers(); };
-  $("#btnSelectNone").onclick = () => { S.selected.clear(); renderPapers(); };
+  $("#btnSelectAll").onclick = () => { visiblePapers().forEach((p) => S.selected.add(p.id)); renderPapers(); renderMain(); };
+  $("#btnSelectNone").onclick = () => { S.selected.clear(); renderPapers(); renderMain(); };
+  $("#onlySel").onchange = renderMain;
   $("#paperSearch").oninput = renderPapers;
   $$(".tab").forEach((b) => b.onclick = () => {
     S.view = b.dataset.view;
@@ -301,7 +308,13 @@ async function init() {
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") $("#reader").classList.add("hidden"); });
   const c = E.getConfig();
   if (c.model) $("#cfgPill").textContent = `${c.model} · ${c.provider === "openai" ? "OpenAI 兼容" : "Anthropic 兼容"}`;
-  if (!c.key) $("#cfgPill").classList.add("warn");
+  if (!c.key) $("#cfgPill").classList.add("warn"); else $("#cfgPill").classList.remove("warn");
+  $$(".term").forEach((t) => {
+    t.tabIndex = 0; t.setAttribute("role", "button");
+    t.onclick = (e) => { e.stopPropagation(); $$(".term").forEach((x) => { if (x !== t) x.classList.remove("open"); }); t.classList.toggle("open"); };
+    t.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); t.click(); } };
+  });
+  document.addEventListener("click", (e) => { if (!e.target.closest || !e.target.closest(".term")) $$(".term").forEach((x) => x.classList.remove("open")); });
   refresh();
   const t = E.state.currentTask ? E.getTask(E.state.currentTask) : null;
   if (t && ["running", "queued"].includes(t.state)) pollTask();
