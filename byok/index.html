@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 缺口挖掘助手 · v0.2 纯前端版</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="demo-banner">v0.2 纯前端版（BYOK）：PDF 在浏览器内解析（仅文字层，扫描件不支持 OCR），模型调用由浏览器直连你填写的 endpoint；API key 只保存在本标签页（sessionStorage），本页面不含任何固定密钥，结果保存在本浏览器（IndexedDB）。</div>
+
+<!-- 顶栏 -->
+<div class="topbar">
+  <div class="brand">AI 缺口挖掘助手 <span class="src">v0.2</span></div>
+  <button class="btn" id="btnUpload">上传 PDF</button>
+  <input type="file" id="fileInput" accept="application/pdf,.pdf" multiple class="hidden">
+  <button class="btn sm" id="btnCfg">模型设置</button>
+  <div id="cfgPill" class="src warn">未配置模型</div>
+  <div class="spacer"></div>
+  <div id="taskPill" class="task-pill hidden"><span class="pill-dot"></span><b id="pillText">准备中</b><button class="btn sm" id="btnCancel">取消</button></div>
+  <button class="btn primary" id="btnAnalyzeSelected">分析所选</button>
+  <button class="btn" id="btnAnalyzeAll">一键全量分析</button>
+</div>
+
+<!-- 三栏 -->
+<div class="cols" id="cols">
+  <!-- 左栏 -->
+  <div class="col left">
+    <div class="panel">
+      <div class="row"><h2>文献</h2><div class="spacer"></div><span class="src" id="paperCount">0 篇</span></div>
+      <input class="search" id="paperSearch" placeholder="按文件名/标题搜索" style="width:100%;margin:6px 0">
+      <div class="row">
+        <button class="btn sm" id="btnSelectAll">全选当前</button>
+        <button class="btn sm" id="btnSelectNone">取消勾选</button>
+        <div class="spacer"></div>
+        <button class="btn sm danger" id="btnClear">清空</button>
+      </div>
+    </div>
+    <div class="paper-list" id="paperList"></div>
+  </div>
+
+  <!-- 中栏 -->
+  <div class="col mid">
+    <div class="panel">
+      <div class="row">
+        <button class="tab on" data-view="evidence">证据<span class="n" id="tabN1">0</span></button>
+        <button class="tab" data-view="gap">缺口<span class="n" id="tabN2">0</span></button>
+        <button class="tab" data-view="idea">选题<span class="n" id="tabN3">0</span></button>
+        <div class="spacer"></div>
+      </div>
+      <input class="search" id="searchBox" placeholder="按关键词 / 主题 / 文献名过滤">
+    </div>
+    <div class="term-bar">
+      术语：
+      <span class="term" data-tip="原文中能直接核对的一句话；带文献、页码、维度与引句，可点回原文。"><b>证据</b></span>
+      <span class="term" data-tip="现有研究没回答的问题、结论相互冲突之处，或结论成立条件尚未被检验的地方；分「未覆盖 / 结论冲突 / 边界未验证」三类。"><b>缺口</b></span>
+      <span class="term" data-tip="结论在什么条件、样本或数据层级下才成立；边界未验证意味着换个样本或情境可能失效，是值得研究的地方。"><b>边界条件</b></span>
+      <span class="term" data-tip="本文归纳缺口的口径：只找「可以做成研究选题」的缺口，每条缺口都配证据链。"><b>研究机会型</b></span>
+    </div>
+    <div id="warnings" class="banner-warn hidden"></div>
+    <div class="body" id="mainBody"></div>
+  </div>
+
+  <!-- 右栏 -->
+  <div class="col right"><div class="drawer" id="drawer">
+    <div class="empty">点击左侧或中间的任一结果，这里会显示完整内容与原文引句。<br>再点「查看原文页」即可跳转到原文并高亮。</div>
+  </div></div>
+</div>
+
+<div class="foot-note">说明：PDF 解析、证据/缺口/选题生成在浏览器内完成；仅在分析时把文献片段发送到你填写的模型 endpoint。密钥只保存在本标签页且仅发送到该 endpoint；页面与仓库不含任何密钥。</div>
+
+<div class="toast" id="toast"></div>
+<div id="busy" class="busy hidden"><div class="busy-box"><div class="spin"></div><span id="busyText">处理中…</span></div></div>
+
+<!-- 模态：模型设置 -->
+<div class="modal hidden" id="mCfg">
+  <div class="modal-box">
+    <h3>模型设置</h3>
+    <div class="note" style="font-size:12px">API key 只保存在本标签页（sessionStorage），关闭标签即失效；不要使用他人账号的密钥。</div>
+    <dl class="kv">
+      <dt>协议</dt><dd><select id="cfgProvider"><option value="anthropic">Anthropic Messages 兼容</option><option value="openai">OpenAI Chat Completions 兼容</option></select></dd>
+      <dt>Endpoint</dt><dd><input id="cfgBase" placeholder="https://api.siliconflow.cn" style="width:100%"></dd>
+      <dt>Model</dt><dd><input id="cfgModel" placeholder="deepseek-ai/DeepSeek-V4.1-Flash" style="width:100%"></dd>
+      <dt>API key</dt><dd><input id="cfgKey" type="password" placeholder="sk-..." style="width:100%" autocomplete="off"></dd>
+    </dl>
+    <div class="src" id="cfgHint" style="font-size:12px"></div>
+    <div class="row" style="margin-top:14px"><div class="spacer"></div><button class="btn sm" id="cfgCancel">取消</button><button class="btn sm primary" id="cfgSave">保存</button></div>
+  </div>
+</div>
+
+<!-- 原文阅读器 -->
+<div class="reader hidden" id="reader">
+  <div class="reader-box">
+    <div class="reader-head">
+      <span class="t" id="rdTitle"></span>
+      <div class="spacer"></div>
+      <span class="src" id="rdSrc"></span>
+      <button class="btn sm" id="rdClose">关闭</button>
+    </div>
+    <div class="reader-meta" id="rdMeta"></div>
+    <div class="reader-body" id="rdBody"></div>
+    <div class="reader-foot" id="rdFoot"></div>
+  </div>
+</div>
+
+<script src="vendor/pdf.min.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
